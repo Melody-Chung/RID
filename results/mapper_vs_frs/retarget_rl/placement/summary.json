@@ -1,0 +1,668 @@
+{
+ "frs": {
+  "placed": 19,
+  "n": 30,
+  "named_lift": 26,
+  "named_lift_304": 26,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "frs",
+   "ref_n": 30,
+   "ref_same_grasp": 1.0,
+   "ref_same_outcome": 1.0,
+   "ref_named_lift": 26,
+   "predicate_agree": 1.0
+  },
+  "away": 7,
+  "peak": 19.449999999999996,
+  "high": 10
+ },
+ "frsdsrl": {
+  "placed": 6,
+  "n": 30,
+  "named_lift": 25,
+  "named_lift_304": 24,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "frsdsrl",
+   "ref_n": 30,
+   "ref_same_grasp": 0.5,
+   "ref_same_outcome": 0.8333333333333334,
+   "ref_named_lift": 25,
+   "predicate_agree": 1.0
+  },
+  "away": 21,
+  "peak": 18.5,
+  "high": 5
+ },
+ "frsdsrlnocarry": {
+  "placed": 16,
+  "n": 30,
+  "named_lift": 25,
+  "named_lift_304": 24,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "frsdsrl",
+   "ref_n": 30,
+   "ref_same_grasp": 0.5,
+   "ref_same_outcome": 0.8333333333333334,
+   "ref_named_lift": 25,
+   "predicate_agree": 1.0
+  },
+  "away": 4,
+  "peak": 20.4,
+  "high": 17
+ },
+ "frsdsrloff": {
+  "placed": 13,
+  "n": 30,
+  "named_lift": 25,
+  "named_lift_304": 24,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "frsdsrl",
+   "ref_n": 30,
+   "ref_same_grasp": 0.5,
+   "ref_same_outcome": 0.8333333333333334,
+   "ref_named_lift": 25,
+   "predicate_agree": 1.0
+  },
+  "away": 11,
+  "peak": 19.799999999999997,
+  "high": 12
+ },
+ "frsnocarry": {
+  "placed": 19,
+  "n": 30,
+  "named_lift": 26,
+  "named_lift_304": 26,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "frs",
+   "ref_n": 30,
+   "ref_same_grasp": 1.0,
+   "ref_same_outcome": 1.0,
+   "ref_named_lift": 26,
+   "predicate_agree": 1.0
+  },
+  "away": 4,
+  "peak": 19.699999999999996,
+  "high": 12
+ },
+ "mapper": {
+  "placed": 13,
+  "n": 30,
+  "named_lift": 27,
+  "named_lift_304": 27,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "mapper",
+   "ref_n": 30,
+   "ref_same_grasp": 1.0,
+   "ref_same_outcome": 1.0,
+   "ref_named_lift": 27,
+   "predicate_agree": 1.0
+  },
+  "away": 4,
+  "peak": 18.5,
+  "high": 1
+ },
+ "mapperdsrl": {
+  "placed": 12,
+  "n": 30,
+  "named_lift": 26,
+  "named_lift_304": 26,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "mapperdsrl",
+   "ref_n": 30,
+   "ref_same_grasp": 0.43333333333333335,
+   "ref_same_outcome": 0.9,
+   "ref_named_lift": 25,
+   "predicate_agree": 1.0
+  },
+  "away": 6,
+  "peak": 18.649999999999995,
+  "high": 8
+ },
+ "mapperdsrlnocarry": {
+  "placed": 17,
+  "n": 30,
+  "named_lift": 26,
+  "named_lift_304": 26,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "mapperdsrl",
+   "ref_n": 30,
+   "ref_same_grasp": 0.43333333333333335,
+   "ref_same_outcome": 0.9,
+   "ref_named_lift": 25,
+   "predicate_agree": 1.0
+  },
+  "away": 1,
+  "peak": 20.299999999999997,
+  "high": 15
+ },
+ "mapperdsrloff": {
+  "placed": 11,
+  "n": 30,
+  "named_lift": 26,
+  "named_lift_304": 26,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "mapperdsrl",
+   "ref_n": 30,
+   "ref_same_grasp": 0.43333333333333335,
+   "ref_same_outcome": 0.9,
+   "ref_named_lift": 25,
+   "predicate_agree": 1.0
+  },
+  "away": 5,
+  "peak": 18.0,
+  "high": 4
+ },
+ "mappernocarry": {
+  "placed": 22,
+  "n": 30,
+  "named_lift": 27,
+  "named_lift_304": 27,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "mapper",
+   "ref_n": 30,
+   "ref_same_grasp": 1.0,
+   "ref_same_outcome": 1.0,
+   "ref_named_lift": 27,
+   "predicate_agree": 1.0
+  },
+  "away": 3,
+  "peak": 20.599999999999994,
+  "high": 19
+ },
+ "pi0": {
+  "placed": 1,
+  "n": 30,
+  "named_lift": 4,
+  "named_lift_304": 3,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "pi0",
+   "ref_n": 30,
+   "ref_same_grasp": 1.0,
+   "ref_same_outcome": 1.0,
+   "ref_named_lift": 3,
+   "predicate_agree": 1.0
+  },
+  "away": 3,
+  "peak": 29.499999999999993,
+  "high": 4
+ },
+ "plaindsrl": {
+  "placed": 7,
+  "n": 30,
+  "named_lift": 16,
+  "named_lift_304": 15,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "plaindsrl",
+   "ref_n": 30,
+   "ref_same_grasp": 0.5,
+   "ref_same_outcome": 0.7666666666666667,
+   "ref_named_lift": 12,
+   "predicate_agree": 1.0
+  },
+  "away": 7,
+  "peak": 30.200000000000003,
+  "high": 14
+ },
+ "plaindsrloff": {
+  "placed": 10,
+  "n": 30,
+  "named_lift": 16,
+  "named_lift_304": 15,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "plaindsrl",
+   "ref_n": 30,
+   "ref_same_grasp": 0.5,
+   "ref_same_outcome": 0.7666666666666667,
+   "ref_named_lift": 12,
+   "predicate_agree": 1.0
+  },
+  "away": 3,
+  "peak": 29.75,
+  "high": 15
+ },
+ "residual": {
+  "placed": 13,
+  "n": 30,
+  "named_lift": 23,
+  "named_lift_304": 23,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "residual",
+   "ref_n": 30,
+   "ref_same_grasp": 1.0,
+   "ref_same_outcome": 1.0,
+   "ref_named_lift": 23,
+   "predicate_agree": 1.0
+  },
+  "away": 5,
+  "peak": 19.5,
+  "high": 11
+ },
+ "residual053": {
+  "placed": 11,
+  "n": 30,
+  "named_lift": 24,
+  "named_lift_304": 24,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": null,
+   "ref_n": 0,
+   "ref_same_grasp": null,
+   "ref_same_outcome": null,
+   "ref_named_lift": 0,
+   "predicate_agree": 1.0
+  },
+  "away": 8,
+  "peak": 17.799999999999997,
+  "high": 5
+ },
+ "residual053nocarry": {
+  "placed": 17,
+  "n": 30,
+  "named_lift": 24,
+  "named_lift_304": 24,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": null,
+   "ref_n": 0,
+   "ref_same_grasp": null,
+   "ref_same_outcome": null,
+   "ref_named_lift": 0,
+   "predicate_agree": 1.0
+  },
+  "away": 0,
+  "peak": 19.699999999999996,
+  "high": 11
+ },
+ "residualnocarry": {
+  "placed": 20,
+  "n": 30,
+  "named_lift": 23,
+  "named_lift_304": 23,
+  "sanity": {
+   "determinism": 0.0,
+   "ref": "residual",
+   "ref_n": 30,
+   "ref_same_grasp": 1.0,
+   "ref_same_outcome": 1.0,
+   "ref_named_lift": 23,
+   "predicate_agree": 1.0
+  },
+  "away": 0,
+  "peak": 20.099999999999994,
+  "high": 15
+ },
+ "steered_vs_handoff": {
+  "plaindsrl": {
+   "steered": 7,
+   "handoff": 10,
+   "only_steered": 1,
+   "only_handoff": 4,
+   "p": 0.375
+  },
+  "frs": {
+   "steered": 19,
+   "handoff": 19,
+   "only_steered": 3,
+   "only_handoff": 3,
+   "p": 1.0
+  },
+  "frsdsrl": {
+   "steered": 6,
+   "handoff": 16,
+   "only_steered": 1,
+   "only_handoff": 11,
+   "p": 0.00634765625
+  },
+  "mapper": {
+   "steered": 13,
+   "handoff": 22,
+   "only_steered": 0,
+   "only_handoff": 9,
+   "p": 0.00390625
+  },
+  "mapperdsrl": {
+   "steered": 12,
+   "handoff": 17,
+   "only_steered": 3,
+   "only_handoff": 8,
+   "p": 0.2265625
+  },
+  "residual": {
+   "steered": 13,
+   "handoff": 20,
+   "only_steered": 0,
+   "only_handoff": 7,
+   "p": 0.015625
+  },
+  "residual053": {
+   "steered": 11,
+   "handoff": 17,
+   "only_steered": 0,
+   "only_handoff": 6,
+   "p": 0.03125
+  }
+ },
+ "pairs": {
+  "mapperdsrl - frsdsrl": {
+   "only_first": 7,
+   "only_second": 1,
+   "p": 0.0703125
+  },
+  "frsdsrl - frs": {
+   "only_first": 0,
+   "only_second": 13,
+   "p": 0.000244140625
+  },
+  "mapperdsrl - mapper": {
+   "only_first": 2,
+   "only_second": 3,
+   "p": 1.0
+  },
+  "plaindsrl - pi0": {
+   "only_first": 6,
+   "only_second": 0,
+   "p": 0.03125
+  },
+  "mapper - frs": {
+   "only_first": 2,
+   "only_second": 8,
+   "p": 0.109375
+  },
+  "frs - residual": {
+   "only_first": 9,
+   "only_second": 3,
+   "p": 0.14599609375
+  },
+  "mapper - residual": {
+   "only_first": 3,
+   "only_second": 3,
+   "p": 1.0
+  },
+  "frs - residual053": {
+   "only_first": 9,
+   "only_second": 1,
+   "p": 0.021484375
+  },
+  "mapper - residual053": {
+   "only_first": 3,
+   "only_second": 1,
+   "p": 0.625
+  },
+  "residual - residual053": {
+   "only_first": 3,
+   "only_second": 1,
+   "p": 0.625
+  },
+  "frsdsrl - plaindsrl": {
+   "only_first": 6,
+   "only_second": 7,
+   "p": 1.0
+  },
+  "mapperdsrl - plaindsrl": {
+   "only_first": 11,
+   "only_second": 6,
+   "p": 0.332305908203125
+  }
+ },
+ "pairs_handoff": {
+  "mapperdsrlnocarry - frsdsrlnocarry": {
+   "only_first": 5,
+   "only_second": 4,
+   "p": 1.0
+  },
+  "frsdsrlnocarry - frsnocarry": {
+   "only_first": 3,
+   "only_second": 6,
+   "p": 0.5078125
+  },
+  "mapperdsrlnocarry - mappernocarry": {
+   "only_first": 3,
+   "only_second": 8,
+   "p": 0.2265625
+  },
+  "plaindsrloff - pi0": {
+   "only_first": 9,
+   "only_second": 0,
+   "p": 0.00390625
+  },
+  "mappernocarry - frsnocarry": {
+   "only_first": 7,
+   "only_second": 4,
+   "p": 0.548828125
+  },
+  "frsnocarry - residualnocarry": {
+   "only_first": 5,
+   "only_second": 6,
+   "p": 1.0
+  },
+  "mappernocarry - residualnocarry": {
+   "only_first": 4,
+   "only_second": 2,
+   "p": 0.6875
+  },
+  "frsnocarry - residual053nocarry": {
+   "only_first": 6,
+   "only_second": 4,
+   "p": 0.75390625
+  },
+  "mappernocarry - residual053nocarry": {
+   "only_first": 8,
+   "only_second": 3,
+   "p": 0.2265625
+  },
+  "residualnocarry - residual053nocarry": {
+   "only_first": 5,
+   "only_second": 2,
+   "p": 0.453125
+  },
+  "frsdsrlnocarry - plaindsrloff": {
+   "only_first": 11,
+   "only_second": 5,
+   "p": 0.210113525390625
+  },
+  "mapperdsrlnocarry - plaindsrloff": {
+   "only_first": 13,
+   "only_second": 6,
+   "p": 0.1670684814453125
+  }
+ },
+ "variants": {
+  "frsdsrloff - frsdsrl": {
+   "only_first": 10,
+   "only_second": 3,
+   "p": 0.09228515625
+  },
+  "mapperdsrloff - mapperdsrl": {
+   "only_first": 1,
+   "only_second": 2,
+   "p": 1.0
+  },
+  "plaindsrloff - plaindsrl": {
+   "only_first": 4,
+   "only_second": 1,
+   "p": 0.375
+  },
+  "frsnocarry - frs": {
+   "only_first": 3,
+   "only_second": 3,
+   "p": 1.0
+  },
+  "mappernocarry - mapper": {
+   "only_first": 9,
+   "only_second": 0,
+   "p": 0.00390625
+  },
+  "residualnocarry - residual": {
+   "only_first": 7,
+   "only_second": 0,
+   "p": 0.015625
+  },
+  "frsdsrlnocarry - frsdsrl": {
+   "only_first": 11,
+   "only_second": 1,
+   "p": 0.00634765625
+  },
+  "mapperdsrlnocarry - mapperdsrl": {
+   "only_first": 8,
+   "only_second": 3,
+   "p": 0.2265625
+  },
+  "residual053nocarry - residual053": {
+   "only_first": 6,
+   "only_second": 0,
+   "p": 0.03125
+  }
+ },
+ "outcomes": {
+  "pi0": {
+   "placed": 1,
+   "dropped on the way": 2,
+   "let go at the basket, not in": 0,
+   "still holding at step 400": 1,
+   "other object lifted": 15,
+   "not lifted": 11
+  },
+  "plaindsrl": {
+   "placed": 7,
+   "dropped on the way": 6,
+   "let go at the basket, not in": 1,
+   "still holding at step 400": 2,
+   "other object lifted": 9,
+   "not lifted": 5
+  },
+  "frs": {
+   "placed": 19,
+   "dropped on the way": 2,
+   "let go at the basket, not in": 0,
+   "still holding at step 400": 5,
+   "other object lifted": 0,
+   "not lifted": 4
+  },
+  "frsdsrl": {
+   "placed": 6,
+   "dropped on the way": 17,
+   "let go at the basket, not in": 0,
+   "still holding at step 400": 2,
+   "other object lifted": 0,
+   "not lifted": 5
+  },
+  "mapper": {
+   "placed": 13,
+   "dropped on the way": 2,
+   "let go at the basket, not in": 10,
+   "still holding at step 400": 2,
+   "other object lifted": 0,
+   "not lifted": 3
+  },
+  "mapperdsrl": {
+   "placed": 12,
+   "dropped on the way": 1,
+   "let go at the basket, not in": 7,
+   "still holding at step 400": 6,
+   "other object lifted": 0,
+   "not lifted": 4
+  },
+  "residual": {
+   "placed": 13,
+   "dropped on the way": 3,
+   "let go at the basket, not in": 1,
+   "still holding at step 400": 6,
+   "other object lifted": 0,
+   "not lifted": 7
+  },
+  "residual053": {
+   "placed": 11,
+   "dropped on the way": 6,
+   "let go at the basket, not in": 6,
+   "still holding at step 400": 1,
+   "other object lifted": 0,
+   "not lifted": 6
+  },
+  "frsdsrloff": {
+   "placed": 13,
+   "dropped on the way": 6,
+   "let go at the basket, not in": 1,
+   "still holding at step 400": 5,
+   "other object lifted": 0,
+   "not lifted": 5
+  },
+  "mapperdsrloff": {
+   "placed": 11,
+   "dropped on the way": 4,
+   "let go at the basket, not in": 8,
+   "still holding at step 400": 3,
+   "other object lifted": 0,
+   "not lifted": 4
+  },
+  "plaindsrloff": {
+   "placed": 10,
+   "dropped on the way": 2,
+   "let go at the basket, not in": 1,
+   "still holding at step 400": 3,
+   "other object lifted": 9,
+   "not lifted": 5
+  },
+  "frsnocarry": {
+   "placed": 19,
+   "dropped on the way": 6,
+   "let go at the basket, not in": 0,
+   "still holding at step 400": 1,
+   "other object lifted": 0,
+   "not lifted": 4
+  },
+  "mappernocarry": {
+   "placed": 22,
+   "dropped on the way": 2,
+   "let go at the basket, not in": 2,
+   "still holding at step 400": 1,
+   "other object lifted": 0,
+   "not lifted": 3
+  },
+  "residualnocarry": {
+   "placed": 20,
+   "dropped on the way": 0,
+   "let go at the basket, not in": 1,
+   "still holding at step 400": 2,
+   "other object lifted": 0,
+   "not lifted": 7
+  },
+  "frsdsrlnocarry": {
+   "placed": 16,
+   "dropped on the way": 5,
+   "let go at the basket, not in": 1,
+   "still holding at step 400": 3,
+   "other object lifted": 0,
+   "not lifted": 5
+  },
+  "mapperdsrlnocarry": {
+   "placed": 17,
+   "dropped on the way": 2,
+   "let go at the basket, not in": 6,
+   "still holding at step 400": 1,
+   "other object lifted": 0,
+   "not lifted": 4
+  },
+  "residual053nocarry": {
+   "placed": 17,
+   "dropped on the way": 2,
+   "let go at the basket, not in": 5,
+   "still holding at step 400": 0,
+   "other object lifted": 0,
+   "not lifted": 6
+  }
+ }
+}

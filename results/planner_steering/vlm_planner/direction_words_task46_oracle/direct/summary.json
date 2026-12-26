@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "arm": "direct_q",
+    "task": 46,
+    "radius": 2.0,
+    "lam": 0.5,
+    "args": {
+      "checkpoint": ".local/models/pi0-libero",
+      "sim_python": "~/miniforge3/envs/libero/bin/python",
+      "out": "runs/planner_steering/vlm_planner/qual46_direct_q",
+      "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+      "suite": "libero_90",
+      "task_ids": "46",
+      "episodes": 10,
+      "seed": 100,
+      "max_t": 300,
+      "planner": "none",
+      "llm_model": "gpt-6-astra",
+      "llm_effort": "medium",
+      "script": "",
+      "steer": "noise",
+      "no_objects": false,
+      "max_seg_steps": 25,
+      "max_units": 0.6,
+      "refine": 5,
+      "no_zero_leak": false,
+      "solve": "rows",
+      "grip_latch": true,
+      "adapt": true,
+      "baseline_steps": 10,
+      "max_llm_calls": 80,
+      "history": 6,
+      "batch": 1,
+      "num_steps": 10,
+      "gif_stride": 2,
+      "task_list": [
+        46
+      ],
+      "task_id": 46,
+      "arm": "direct_q",
+      "errors": "0,20,40",
+      "radius": 2.0,
+      "lam": 0.5,
+      "k_samples": 3,
+      "max_attempts": 3
+    }
+  },
+  "rows": [
+    {
+      "err_cm": 0.0,
+      "n": 10,
+      "success": 7,
+      "steps": 252.0,
+      "attempts": 1.2,
+      "decisions": 8.3,
+      "calls": 25.4,
+      "first_grasp_err": 1.6542091733387556,
+      "container_moved": 3.055378240624052e-13,
+      "soft_s": NaN
+    },
+    {
+      "err_cm": 20.0,
+      "n": 10,
+      "success": 7,
+      "steps": 240.2,
+      "attempts": 1.3,
+      "decisions": 7.9,
+      "calls": 25.4,
+      "first_grasp_err": 1.7377248628025597,
+      "container_moved": 3.0553766663696985e-13,
+      "soft_s": NaN
+    },
+    {
+      "err_cm": 40.0,
+      "n": 10,
+      "success": 4,
+      "steps": 286.8,
+      "attempts": 1.6,
+      "decisions": 9.2,
+      "calls": 31.2,
+      "first_grasp_err": 3.026893395209143,
+      "container_moved": 3.0554086538281957e-13,
+      "soft_s": NaN
+    }
+  ]
+}

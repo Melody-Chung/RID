@@ -1,0 +1,138 @@
+{
+  "probe": "runs/noise_action_map/flow_inversion/1d_probe/probe.npz",
+  "task": "KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet",
+  "states": 50,
+  "rows": [
+    {
+      "editor": "inv:frs",
+      "method": "FRS (reverse Euler)",
+      "n": 50,
+      "z_mse": 2.5369429278373716,
+      "z_mse_median": 2.5684869289398193,
+      "z_mse_ci95": [
+        2.411212008446455,
+        2.6934358055487926
+      ],
+      "z_mse_act": 1.1709466934204102,
+      "z_mse_act_median": 1.1693803668022156,
+      "z_mse_act_ci95": [
+        1.1283718422914926,
+        1.218260176807642
+      ],
+      "z_mse_pad": 2.9194219183921812,
+      "z_mse_pad_median": 2.9138699769973755,
+      "z_mse_pad_ci95": [
+        2.765206353652936,
+        3.1112471693916754
+      ],
+      "z_cos": -0.2557803294294224,
+      "z_cos_median": -0.28733176339576083,
+      "z_cos_ci95": [
+        -0.31527384375959255,
+        -0.2072906760416508
+      ],
+      "action_mse": 0.0014400345864123666,
+      "action_mse_median": 0.0002682540798559785,
+      "action_mse_ci95": [
+        0.0002959828156387327,
+        0.0027324184059370265
+      ],
+      "latency_ms": 214.1332151007373,
+      "latency_ms_median": 160.6515900020895,
+      "latency_ms_ci95": [
+        160.47265384930267,
+        326.34031034025764
+      ]
+    },
+    {
+      "editor": "inv:flowdagger",
+      "method": "FlowDAgger (reverse Euler + per-step FP)",
+      "n": 50,
+      "z_mse": 2.6656005239486693,
+      "z_mse_median": 2.696789026260376,
+      "z_mse_ci95": [
+        2.5326717441150777,
+        2.829253628861272
+      ],
+      "z_mse_act": 1.1203606343269348,
+      "z_mse_act_median": 1.1602559685707092,
+      "z_mse_act_ci95": [
+        1.0627717098651024,
+        1.185426514405122
+      ],
+      "z_mse_pad": 3.098267674446106,
+      "z_mse_pad_median": 3.12433922290802,
+      "z_mse_pad_ci95": [
+        2.9375413192556454,
+        3.292667954641839
+      ],
+      "z_cos": -0.22433372178411667,
+      "z_cos_median": -0.2549141516672559,
+      "z_cos_ci95": [
+        -0.284224293235086,
+        -0.17579739372705736
+      ],
+      "action_mse": 0.00046687041520272033,
+      "action_mse_median": 4.886449687546701e-06,
+      "action_mse_ci95": [
+        5.004573143594371e-06,
+        0.001440552318553993
+      ],
+      "latency_ms": 425.3556900406693,
+      "latency_ms_median": 367.3201514975517,
+      "latency_ms_ci95": [
+        367.3319946208467,
+        543.8188000510801
+      ]
+    },
+    {
+      "editor": "inv:unisteer",
+      "method": "UniSteer (per-step fixed point)",
+      "n": 50,
+      "z_mse": 1.27831139087677,
+      "z_mse_median": 1.2629994750022888,
+      "z_mse_ci95": [
+        1.2251161503195762,
+        1.3438802158055096
+      ],
+      "z_mse_act": 1.1446449607610703,
+      "z_mse_act_median": 1.1084638237953186,
+      "z_mse_act_ci95": [
+        1.0377557810252676,
+        1.2668352967047172
+      ],
+      "z_mse_pad": 1.3157380044460296,
+      "z_mse_pad_median": 1.2923146486282349,
+      "z_mse_pad_ci95": [
+        1.2712983068972825,
+        1.3709036929208949
+      ],
+      "z_cos": 0.019799247280567474,
+      "z_cos_median": 0.023860100702783136,
+      "z_cos_ci95": [
+        -0.02927421426421665,
+        0.05832476825241238
+      ],
+      "action_mse": 1.7562340281074286e-05,
+      "action_mse_median": 1.593196611793246e-05,
+      "action_mse_ci95": [
+        1.4740976166649488e-05,
+        2.1604738185146736e-05
+      ],
+      "latency_ms": 829.4020199798979,
+      "latency_ms_median": 778.2745445001638,
+      "latency_ms_ci95": [
+        779.3085685411663,
+        927.5307286922204
+      ]
+    }
+  ],
+  "definitions": {
+    "z_mse": "mean((z' - z)^2) over all H x 32 noise entries; z' = invert(denoise(z))",
+    "z_mse_act": "same, first 7 noise dims (aligned with the env action dims)",
+    "z_mse_pad": "same, padded dims 7..31",
+    "z_cos": "cosine similarity between z' and z",
+    "action_mse": "mean((denoise(z') - denoise(z))^2) in env action space",
+    "reference": "E[(z - z_indep)^2] = 2 for an unrelated N(0, I) sample"
+  }
+}

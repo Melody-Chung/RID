@@ -1,0 +1,57 @@
+{
+  "args": {
+    "checkpoint": ".local/models/pi0-libero",
+    "out": "runs/noise_action_map/chunk_horizon/probe",
+    "sim_python": "~/miniforge3/envs/libero/bin/python",
+    "suite": "libero_goal",
+    "task_id": 0,
+    "episodes": 15,
+    "max_states": 50,
+    "states_per_episode": 4,
+    "max_t": 300,
+    "seed": 0,
+    "batch": 1,
+    "num_steps": 10,
+    "fp_per_step": 5,
+    "unisteer_iters": 16,
+    "exec_steps": 50,
+    "advance_steps": 10,
+    "directions": "+x,-x,+y,-y,+z,-z,+x>+z,+z>+x,+x>-x,+y>-y",
+    "alphas": "0.25",
+    "editors": "direct,inv:flowdagger",
+    "edit_mode": "offset",
+    "segment_steps": 5,
+    "pad_mode": "keep_base",
+    "save_videos": 2,
+    "no_exec": false
+  },
+  "task": "open_the_middle_drawer_of_the_cabinet",
+  "prompt": "open the middle drawer of the cabinet",
+  "env_dim": 7,
+  "action_execution": "openpi_libero_passthrough_v1",
+  "directions": [
+    "+x",
+    "-x",
+    "+y",
+    "-y",
+    "+z",
+    "-z",
+    "+x>+z",
+    "+z>+x",
+    "+x>-x",
+    "+y>-y"
+  ],
+  "alphas": [
+    0.25
+  ],
+  "editors": [
+    "direct",
+    "inv:flowdagger"
+  ],
+  "action_scale": null,
+  "branch_check": 0.0,
+  "exec_steps": 50,
+  "advance_steps": 10,
+  "H": 50,
+  "n_states": 50
+}

@@ -1,0 +1,56 @@
+{
+  "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+  "task": "open_the_middle_drawer_of_the_cabinet",
+  "states": 50,
+  "rows": [
+    {
+      "editor": "inv:flowdagger",
+      "method": "FlowDAgger (reverse Euler + per-step FP)",
+      "n": 50,
+      "z_mse": 2.2010182476043703,
+      "z_mse_median": 2.1985464096069336,
+      "z_mse_ci95": [
+        2.0396030895411967,
+        2.362124903757985
+      ],
+      "z_mse_act": 1.1382916045188904,
+      "z_mse_act_median": 1.128873586654663,
+      "z_mse_act_ci95": [
+        1.079634112983942,
+        1.2020997985887987
+      ],
+      "z_mse_pad": 2.498581666946411,
+      "z_mse_pad_median": 2.4777777194976807,
+      "z_mse_pad_ci95": [
+        2.306815127059817,
+        2.6882482518752417
+      ],
+      "z_cos": -0.05720458683858389,
+      "z_cos_median": -0.07447951891595239,
+      "z_cos_ci95": [
+        -0.12377345756452242,
+        0.011217758634444254
+      ],
+      "action_mse": 4.977340827281296e-06,
+      "action_mse_median": 4.80437302030623e-06,
+      "action_mse_ci95": [
+        4.730709375048529e-06,
+        5.255181596851343e-06
+      ],
+      "latency_ms": 426.08436957976664,
+      "latency_ms_median": 362.63387050348683,
+      "latency_ms_ci95": [
+        362.42848260372176,
+        560.972122583909
+      ]
+    }
+  ],
+  "definitions": {
+    "z_mse": "mean((z' - z)^2) over all H x 32 noise entries; z' = invert(denoise(z))",
+    "z_mse_act": "same, first 7 noise dims (aligned with the env action dims)",
+    "z_mse_pad": "same, padded dims 7..31",
+    "z_cos": "cosine similarity between z' and z",
+    "action_mse": "mean((denoise(z') - denoise(z))^2) in env action space",
+    "reference": "E[(z - z_indep)^2] = 2 for an unrelated N(0, I) sample"
+  }
+}

@@ -1,0 +1,115 @@
+{
+ "n": 35,
+ "arms": {
+  "policy alone": {
+   "err": 4.134164914914051,
+   "side": 0.5966517857142857
+  },
+  "always go (noise)": {
+   "err": 4.614617069912549,
+   "side": 0.45714285714285713
+  },
+  "always hold (noise)": {
+   "err": 4.100112763467948,
+   "side": 0.5428571428571428
+  },
+  "N1 bit -> noise": {
+   "err": 4.507475794325818,
+   "side": 0.4857142857142857
+  },
+  "N4 pick of 4 -> noise": {
+   "err": 4.100907374122328,
+   "side": 0.6
+  },
+  "random of the 4": {
+   "err": 4.202131508996009,
+   "side": 0.6357142857142857
+  },
+  "R3 correction -> residual": {
+   "err": 4.626283640863402,
+   "side": 0.4857142857142857
+  },
+  "R2 vector -> residual": {
+   "err": 5.421625672704677,
+   "side": 0.5428571428571428
+  },
+  "R1s bit -> residual x2.5 / x0": {
+   "err": 8.30769692682715,
+   "side": 0.4857142857142857
+  },
+  "R1m bit -> residual +3 cm along the policy mean / x0": {
+   "err": 5.53048829834594,
+   "side": 0.5714285714285714
+  },
+  "no motion": {
+   "err": 4.848492566872847,
+   "side": 0.5428571428571428
+  }
+ },
+ "pairs": {
+  "N1 bit -> noise vs R3 correction -> residual": {
+   "diff": -0.11880784653758399,
+   "lo": -0.7829373533033448,
+   "hi": 0.6463302215931984,
+   "p": 0.7022,
+   "better": 0.6,
+   "role": "PRIMARY"
+  },
+  "N4 pick of 4 -> noise vs R3 correction -> residual": {
+   "diff": -0.5253762667410722,
+   "lo": -1.0166145747564943,
+   "hi": 0.013624732176222043,
+   "p": 0.0562,
+   "better": 0.6,
+   "role": "secondary"
+  },
+  "N1 bit -> noise vs R1m bit -> residual +3 cm along the policy mean / x0": {
+   "diff": -1.023012504020123,
+   "lo": -1.9615066573745212,
+   "hi": 0.008553434696689597,
+   "p": 0.0522,
+   "better": 0.6571428571428571,
+   "role": "secondary"
+  },
+  "N1 bit -> noise vs R1s bit -> residual x2.5 / x0": {
+   "diff": -3.8002211325013335,
+   "lo": -5.627485059345184,
+   "hi": -2.0039811997870856,
+   "p": 0.0002,
+   "better": 0.7714285714285715,
+   "role": "extra"
+  },
+  "N1 bit -> noise vs R2 vector -> residual": {
+   "diff": -0.9141498783788584,
+   "lo": -1.8655298476595168,
+   "hi": 0.05712529673932759,
+   "p": 0.0646,
+   "better": 0.5714285714285714,
+   "role": "extra"
+  },
+  "N1 bit -> noise vs policy alone": {
+   "diff": 0.3733108794117675,
+   "lo": -0.10406990897601222,
+   "hi": 0.8177313816238491,
+   "p": 0.13,
+   "better": 0.4857142857142857,
+   "role": "extra"
+  },
+  "N4 pick of 4 -> noise vs random of the 4": {
+   "diff": -0.10122413487368027,
+   "lo": -0.6814622300494243,
+   "hi": 0.3488189946987585,
+   "p": 0.7354,
+   "better": 0.4857142857142857,
+   "role": "extra"
+  },
+  "R3 correction -> residual vs policy alone": {
+   "diff": 0.4921187259493515,
+   "lo": -0.15039935364191795,
+   "hi": 1.0465821207593646,
+   "p": 0.1382,
+   "better": 0.4,
+   "role": "extra"
+  }
+ }
+}

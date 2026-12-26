@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "args": {
+      "checkpoint": ".local/models/pi0-libero",
+      "sim_python": "~/miniforge3/envs/libero/bin/python",
+      "out": "runs/planner_steering/vlm_planner/sol61_v3_noise",
+      "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+      "suite": "libero_90",
+      "task_ids": "46",
+      "episodes": 5,
+      "seed": 100,
+      "max_t": 400,
+      "planner": "codex",
+      "llm_model": "gpt-6.1-sol",
+      "llm_effort": "low",
+      "script": "",
+      "steer": "noise",
+      "no_objects": false,
+      "max_seg_steps": 25,
+      "max_units": 0.6,
+      "refine": 5,
+      "no_zero_leak": false,
+      "solve": "rows",
+      "grip_latch": true,
+      "adapt": true,
+      "baseline_steps": 10,
+      "max_llm_calls": 80,
+      "history": 6,
+      "batch": 1,
+      "num_steps": 10,
+      "gif_stride": 2,
+      "task_list": [
+        46
+      ],
+      "task_id": 46
+    },
+    "action_execution": "openpi_libero_passthrough_v1",
+    "prompts": {
+      "46": "pick up the alphabet soup and put it in the basket"
+    },
+    "elapsed_s": 498.3867082950019
+  },
+  "rows": [
+    {
+      "task": 46,
+      "prompt": "pick up the alphabet soup and put it in the basket",
+      "episodes": 5,
+      "success": 5,
+      "mean_steps": 126.6,
+      "llm_calls": 52,
+      "mapper": {
+        "n": 161,
+        "median_ratio": 0.9906598430224746,
+        "iqr": [
+          0.9046259476806902,
+          1.0559861515102378
+        ],
+        "sign_ok": 0.9937888198757764,
+        "within_10pct": 0.8322981366459627,
+        "leak_median": 0.009458271786570549,
+        "leak_p90": 0.02109133079648018,
+        "grip_ok": 1.0,
+        "grip_n": 15,
+        "solve_iters": 3.6923076923076925,
+        "row_rms_median": 0.02463550654759739,
+        "row_rms_p90": 0.05883455666030641,
+        "solve_s": 0.842108850139238
+      }
+    }
+  ]
+}

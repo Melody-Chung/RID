@@ -1,0 +1,17 @@
+{
+  "suite": "libero_90",
+  "task_id": 58,
+  "language": "pick up the ketchup and put it in the tray",
+  "target": "ketchup_1",
+  "prompts": {
+    "base": "pick up the ketchup and put it in the tray",
+    "top_1": "pick up the ketchup from the top and put it in the tray",
+    "top_2": "pick up the ketchup from above and put it in the tray",
+    "top_3": "pick up the ketchup with a top-down grasp and put it in the tray",
+    "side_1": "pick up the ketchup from the side and put it in the tray",
+    "side_2": "pick up the ketchup from its side and put it in the tray",
+    "side_3": "pick up the ketchup with a side grasp and put it in the tray",
+    "ctl_blue": "pick up the ketchup from the blue and put it in the tray",
+    "ctl_careful": "pick up the ketchup carefully and put it in the tray"
+  }
+}

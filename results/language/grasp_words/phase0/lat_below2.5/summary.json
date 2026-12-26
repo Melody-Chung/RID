@@ -1,0 +1,54 @@
+{
+  "58/lateral": {
+    "n": 5,
+    "lifted": 5,
+    "labels": {
+      "lateral": 5
+    },
+    "correct": 5,
+    "tilt": 3.3206908091303613,
+    "entry": -0.26428699493408203,
+    "pushed_median": 4.8673240356184374e-08,
+    "pushed_max": 4.867324211632117e-08,
+    "unreached": {}
+  },
+  "58/top": {
+    "n": 5,
+    "lifted": 5,
+    "labels": {
+      "top": 5
+    },
+    "correct": 5,
+    "tilt": 3.4105683747064846,
+    "entry": 12.154984474182129,
+    "pushed_median": 4.8673240356184374e-08,
+    "pushed_max": 4.867324211632117e-08,
+    "unreached": {}
+  },
+  "46/lateral": {
+    "n": 5,
+    "lifted": 5,
+    "labels": {
+      "lateral": 5
+    },
+    "correct": 5,
+    "tilt": 3.1507815668277153,
+    "entry": -0.06791651248931885,
+    "pushed_median": 1.2505512408376805e-11,
+    "pushed_max": 1.2507778579159121e-11,
+    "unreached": {}
+  },
+  "46/top": {
+    "n": 5,
+    "lifted": 5,
+    "labels": {
+      "top": 5
+    },
+    "correct": 5,
+    "tilt": 3.16008899069417,
+    "entry": 12.223398685455322,
+    "pushed_median": 1.2505512408376805e-11,
+    "pushed_max": 1.2507778579159121e-11,
+    "unreached": {}
+  }
+}

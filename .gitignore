@@ -1,0 +1,33 @@
+# Raw outputs and local dependencies
+/runs
+/.local
+/paths.local.sh
+*.npz
+*.log
+*.mp4
+
+# Checkpoints
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+.ruff_cache/
+
+# Credentials, machine-specific notes
+.env
+.env.*
+/CLAUDE.md
+/.claude/
+
+# Editors, operating systems
+.DS_Store
+Thumbs.db
+*.swp
+*~

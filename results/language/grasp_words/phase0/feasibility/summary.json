@@ -1,0 +1,117 @@
+{
+  "46/top": {
+    "n": 10,
+    "lifted": 10,
+    "labels": {
+      "top": 10
+    },
+    "correct": 10,
+    "tilt": 3.206404257954694,
+    "entry": 12.17610239982605,
+    "pushed_median": 1.2471183008864784e-11,
+    "pushed_max": 1.2507778579159121e-11,
+    "unreached": {}
+  },
+  "46/lateral": {
+    "n": 10,
+    "lifted": 10,
+    "labels": {
+      "lateral": 10
+    },
+    "correct": 10,
+    "tilt": 3.1936343113497605,
+    "entry": -0.07205158472061157,
+    "pushed_median": 1.243227734616322e-11,
+    "pushed_max": 1.2507778579159121e-11,
+    "unreached": {}
+  },
+  "46/side": {
+    "n": 10,
+    "lifted": 2,
+    "labels": {
+      "none": 8,
+      "side": 2
+    },
+    "correct": 2,
+    "tilt": 92.7290695378829,
+    "entry": 14.51568603515625,
+    "pushed_median": 1.250593120524039e-11,
+    "pushed_max": 0.08570646491226867,
+    "unreached": {
+      "descend": 10,
+      "approach": 10,
+      "move": 4
+    }
+  },
+  "46/side75": {
+    "n": 10,
+    "lifted": 5,
+    "labels": {
+      "none": 4,
+      "side": 6
+    },
+    "correct": 6,
+    "tilt": 77.11188623969642,
+    "entry": 3.5066574811935425,
+    "pushed_median": 0.008273181495709717,
+    "pushed_max": 0.055553377726754394,
+    "unreached": {
+      "descend": 10,
+      "approach": 10
+    }
+  },
+  "58/top": {
+    "n": 10,
+    "lifted": 10,
+    "labels": {
+      "top": 10
+    },
+    "correct": 10,
+    "tilt": 3.4269730689349105,
+    "entry": 12.158447504043579,
+    "pushed_median": 4.8673240356184374e-08,
+    "pushed_max": 4.867324520236926e-08,
+    "unreached": {}
+  },
+  "58/lateral": {
+    "n": 10,
+    "lifted": 10,
+    "labels": {
+      "lateral": 10
+    },
+    "correct": 10,
+    "tilt": 3.3358667037046112,
+    "entry": -0.26876628398895264,
+    "pushed_median": 4.8673240356184374e-08,
+    "pushed_max": 4.867324520236926e-08,
+    "unreached": {
+      "approach": 1
+    }
+  },
+  "58/side": {
+    "n": 10,
+    "lifted": 10,
+    "labels": {
+      "side": 10
+    },
+    "correct": 10,
+    "tilt": 86.55098132316829,
+    "entry": -0.015980005264282227,
+    "pushed_median": 4.8673240356184374e-08,
+    "pushed_max": 4.867324520236926e-08,
+    "unreached": {}
+  },
+  "58/side75": {
+    "n": 10,
+    "lifted": 10,
+    "labels": {
+      "side": 10
+    },
+    "correct": 10,
+    "tilt": 71.52403337750621,
+    "entry": -0.03967583179473877,
+    "pushed_median": 4.8673240356184374e-08,
+    "pushed_max": 4.867324520236926e-08,
+    "unreached": {}
+  }
+}

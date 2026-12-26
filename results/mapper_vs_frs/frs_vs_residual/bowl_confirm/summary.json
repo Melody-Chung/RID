@@ -1,0 +1,81 @@
+{
+ "new": {
+  "n": 60,
+  "base": 6,
+  "map_lam": 39,
+  "blend": 41,
+  "only_noise": 10,
+  "only_residual": 12,
+  "p": 0.8318119049072266,
+  "per_task": {
+   "13": {
+    "base": 1,
+    "map_lam": 15,
+    "blend": 16
+   },
+   "14": {
+    "base": 5,
+    "map_lam": 17,
+    "blend": 18
+   },
+   "36": {
+    "base": 0,
+    "map_lam": 7,
+    "blend": 7
+   }
+  }
+ },
+ "old": {
+  "n": 30,
+  "base": 2,
+  "map_lam": 23,
+  "blend": 13,
+  "only_noise": 10,
+  "only_residual": 0,
+  "p": 0.001953125,
+  "per_task": {
+   "13": {
+    "base": 0,
+    "map_lam": 9,
+    "blend": 4
+   },
+   "14": {
+    "base": 2,
+    "map_lam": 10,
+    "blend": 8
+   },
+   "36": {
+    "base": 0,
+    "map_lam": 4,
+    "blend": 1
+   }
+  }
+ },
+ "pooled": {
+  "n": 90,
+  "base": 8,
+  "map_lam": 62,
+  "blend": 54,
+  "only_noise": 20,
+  "only_residual": 12,
+  "p": 0.21532714972272515,
+  "per_task": {
+   "13": {
+    "base": 1,
+    "map_lam": 24,
+    "blend": 20
+   },
+   "14": {
+    "base": 7,
+    "map_lam": 27,
+    "blend": 26
+   },
+   "36": {
+    "base": 0,
+    "map_lam": 11,
+    "blend": 8
+   }
+  }
+ },
+ "confirmed": false
+}

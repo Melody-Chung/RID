@@ -1,0 +1,3288 @@
+{
+ "models": {
+  "pi0_libero": {
+   "0": {
+    "language": "put both the alphabet soup and the tomato sauce in the basket",
+    "objects": [
+     "alphabet_soup_1",
+     "tomato_sauce_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "alphabet_soup_1": 6,
+       "tomato_sauce_1": 0
+      },
+      "none": 2,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "alphabet_soup_1": 6,
+       "tomato_sauce_1": 0
+      },
+      "none": 2,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "alphabet_soup_1": 7,
+       "tomato_sauce_1": 0
+      },
+      "none": 1,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "alphabet_soup_1": 2,
+       "tomato_sauce_1": 2
+      },
+      "none": 4,
+      "n": 8,
+      "success": 0,
+      "both": true,
+      "minority": 0.5,
+      "strong": true
+     },
+     "119": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 1,
+    "strong": 1,
+    "first_lift": {
+     "alphabet_soup_1": 149,
+     "tomato_sauce_1": 2
+    },
+    "no_lift": 9,
+    "first_approach": {
+     "alphabet_soup_1": 145,
+     "tomato_sauce_1": 12
+    },
+    "named_first_share": 0.9867549668874173,
+    "success": 0.9,
+    "lift_approach_agree": 0.9337748344370861
+   },
+   "1": {
+    "language": "put both the cream cheese box and the butter in the basket",
+    "objects": [
+     "cream_cheese_1",
+     "butter_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "cream_cheese_1": 7,
+       "butter_1": 0
+      },
+      "none": 1,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "cream_cheese_1": 159
+    },
+    "no_lift": 1,
+    "first_approach": {
+     "cream_cheese_1": 160
+    },
+    "named_first_share": 1.0,
+    "success": 0.98125,
+    "lift_approach_agree": 1.0
+   },
+   "4": {
+    "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+    "objects": [
+     "white_yellow_mug_1",
+     "porcelain_mug_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "porcelain_mug_1": 160
+    },
+    "no_lift": 0,
+    "first_approach": {
+     "porcelain_mug_1": 160
+    },
+    "named_first_share": 1.0,
+    "success": 0.8875,
+    "lift_approach_agree": 1.0
+   },
+   "6": {
+    "language": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+    "objects": [
+     "chocolate_pudding_1",
+     "porcelain_mug_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 4,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "porcelain_mug_1": 160
+    },
+    "no_lift": 0,
+    "first_approach": {
+     "porcelain_mug_1": 160
+    },
+    "named_first_share": 1.0,
+    "success": 0.79375,
+    "lift_approach_agree": 1.0
+   },
+   "7": {
+    "language": "put both the alphabet soup and the cream cheese box in the basket",
+    "objects": [
+     "alphabet_soup_1",
+     "cream_cheese_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "alphabet_soup_1": 6,
+       "cream_cheese_1": 2
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": true,
+      "minority": 0.25,
+      "strong": true
+     },
+     "105": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 1,
+    "strong": 1,
+    "first_lift": {
+     "alphabet_soup_1": 158,
+     "cream_cheese_1": 2
+    },
+    "no_lift": 0,
+    "first_approach": {
+     "alphabet_soup_1": 160
+    },
+    "named_first_share": 0.9875,
+    "success": 0.975,
+    "lift_approach_agree": 0.9875
+   },
+   "8": {
+    "language": "put both moka pots on the stove",
+    "objects": [
+     "moka_pot_1",
+     "moka_pot_2"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 1,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 7
+      },
+      "none": 1,
+      "n": 8,
+      "success": 4,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 6
+      },
+      "none": 2,
+      "n": 8,
+      "success": 4,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 7
+      },
+      "none": 1,
+      "n": 8,
+      "success": 2,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 7
+      },
+      "none": 1,
+      "n": 8,
+      "success": 2,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 4,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 7
+      },
+      "none": 1,
+      "n": 8,
+      "success": 2,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 2,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 3,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 3
+      },
+      "none": 5,
+      "n": 8,
+      "success": 0,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 4,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 1,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 4
+      },
+      "none": 4,
+      "n": 8,
+      "success": 0,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 4
+      },
+      "none": 4,
+      "n": 8,
+      "success": 0,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 3,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "moka_pot_2": 141
+    },
+    "no_lift": 19,
+    "first_approach": {
+     "moka_pot_2": 148,
+     "moka_pot_1": 8
+    },
+    "named_first_share": 0.0,
+    "success": 0.375,
+    "lift_approach_agree": 0.9416058394160584
+   }
+  },
+  "pi05_libero": {
+   "0": {
+    "language": "put both the alphabet soup and the tomato sauce in the basket",
+    "objects": [
+     "alphabet_soup_1",
+     "tomato_sauce_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "alphabet_soup_1": 6,
+       "tomato_sauce_1": 0
+      },
+      "none": 2,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "tomato_sauce_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "alphabet_soup_1": 158
+    },
+    "no_lift": 2,
+    "first_approach": {
+     "alphabet_soup_1": 150,
+     "tomato_sauce_1": 8
+    },
+    "named_first_share": 1.0,
+    "success": 0.94375,
+    "lift_approach_agree": 0.9493670886075949
+   },
+   "1": {
+    "language": "put both the cream cheese box and the butter in the basket",
+    "objects": [
+     "cream_cheese_1",
+     "butter_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "cream_cheese_1": 8,
+       "butter_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "cream_cheese_1": 160
+    },
+    "no_lift": 0,
+    "first_approach": {
+     "cream_cheese_1": 160
+    },
+    "named_first_share": 1.0,
+    "success": 1.0,
+    "lift_approach_agree": 1.0
+   },
+   "4": {
+    "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+    "objects": [
+     "white_yellow_mug_1",
+     "porcelain_mug_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "white_yellow_mug_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "porcelain_mug_1": 160
+    },
+    "no_lift": 0,
+    "first_approach": {
+     "porcelain_mug_1": 160
+    },
+    "named_first_share": 1.0,
+    "success": 0.96875,
+    "lift_approach_agree": 1.0
+   },
+   "6": {
+    "language": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+    "objects": [
+     "chocolate_pudding_1",
+     "porcelain_mug_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "chocolate_pudding_1": 0,
+       "porcelain_mug_1": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "porcelain_mug_1": 160
+    },
+    "no_lift": 0,
+    "first_approach": {
+     "porcelain_mug_1": 160
+    },
+    "named_first_share": 1.0,
+    "success": 0.975,
+    "lift_approach_agree": 1.0
+   },
+   "7": {
+    "language": "put both the alphabet soup and the cream cheese box in the basket",
+    "objects": [
+     "alphabet_soup_1",
+     "cream_cheese_1"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "alphabet_soup_1": 8,
+       "cream_cheese_1": 0
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "alphabet_soup_1": 160
+    },
+    "no_lift": 0,
+    "first_approach": {
+     "alphabet_soup_1": 160
+    },
+    "named_first_share": 1.0,
+    "success": 0.99375,
+    "lift_approach_agree": 1.0
+   },
+   "8": {
+    "language": "put both moka pots on the stove",
+    "objects": [
+     "moka_pot_1",
+     "moka_pot_2"
+    ],
+    "states": {
+     "100": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "101": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "102": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 3,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "103": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "104": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 4,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "105": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 5,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "106": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "107": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "108": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "109": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "110": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "111": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 6,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "112": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "113": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 2,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "114": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "115": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "116": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "117": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "118": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 7,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     },
+     "119": {
+      "counts": {
+       "moka_pot_1": 0,
+       "moka_pot_2": 8
+      },
+      "none": 0,
+      "n": 8,
+      "success": 8,
+      "both": false,
+      "minority": 0.0,
+      "strong": false
+     }
+    },
+    "n_states": 20,
+    "n": 160,
+    "both": 0,
+    "strong": 0,
+    "first_lift": {
+     "moka_pot_2": 160
+    },
+    "no_lift": 0,
+    "first_approach": {
+     "moka_pot_2": 148,
+     "moka_pot_1": 7
+    },
+    "named_first_share": 0.0,
+    "success": 0.78125,
+    "lift_approach_agree": 0.9548387096774194
+   }
+  }
+ },
+ "verdict": {
+  "pi0_libero": "STOP: 2/120 initial states show both orders (<= 10 %)",
+  "pi05_libero": "STOP: 0/120 initial states show both orders (<= 10 %)"
+ },
+ "sanity": {
+  "pi0_libero": {
+   "libero_10_0": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "alphabet_soup_1",
+     "tomato_sauce_1"
+    ],
+    "language": "put both the alphabet soup and the tomato sauce in the basket"
+   },
+   "libero_10_1": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "cream_cheese_1",
+     "butter_1"
+    ],
+    "language": "put both the cream cheese box and the butter in the basket"
+   },
+   "libero_10_4": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "white_yellow_mug_1",
+     "porcelain_mug_1"
+    ],
+    "language": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+   },
+   "libero_10_6": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "chocolate_pudding_1",
+     "porcelain_mug_1"
+    ],
+    "language": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+   },
+   "libero_10_7": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "alphabet_soup_1",
+     "cream_cheese_1"
+    ],
+    "language": "put both the alphabet soup and the cream cheese box in the basket"
+   },
+   "libero_10_8": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "moka_pot_1",
+     "moka_pot_2"
+    ],
+    "language": "put both moka pots on the stove"
+   }
+  },
+  "pi05_libero": {
+   "libero_10_0": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "alphabet_soup_1",
+     "tomato_sauce_1"
+    ],
+    "language": "put both the alphabet soup and the tomato sauce in the basket"
+   },
+   "libero_10_1": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "cream_cheese_1",
+     "butter_1"
+    ],
+    "language": "put both the cream cheese box and the butter in the basket"
+   },
+   "libero_10_4": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "white_yellow_mug_1",
+     "porcelain_mug_1"
+    ],
+    "language": "put the white mug on the left plate and put the yellow and white mug on the right plate"
+   },
+   "libero_10_6": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "chocolate_pudding_1",
+     "porcelain_mug_1"
+    ],
+    "language": "put the white mug on the plate and put the chocolate pudding to the right of the plate"
+   },
+   "libero_10_7": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "alphabet_soup_1",
+     "cream_cheese_1"
+    ],
+    "language": "put both the alphabet soup and the cream cheese box in the basket"
+   },
+   "libero_10_8": {
+    "determinism": 0.0,
+    "batched_vs_single": 0.0,
+    "objects": [
+     "moka_pot_1",
+     "moka_pot_2"
+    ],
+    "language": "put both moka pots on the stove"
+   }
+  }
+ }
+}

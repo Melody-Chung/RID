@@ -1,0 +1,268 @@
+{
+  "grip": {
+    "arms": {
+      "pi0": {
+        "n": 64,
+        "success": 0.5,
+        "by_height": {
+          "2": 0.5,
+          "5": 0.5625,
+          "10": 0.5,
+          "15": 0.4375
+        }
+      },
+      "noise_now": {
+        "n": 64,
+        "success": 0.65625,
+        "by_height": {
+          "2": 0.5,
+          "5": 0.8125,
+          "10": 0.6875,
+          "15": 0.625
+        }
+      },
+      "resid_now": {
+        "n": 64,
+        "success": 0.53125,
+        "by_height": {
+          "2": 0.8125,
+          "5": 1.0,
+          "10": 0.3125,
+          "15": 0.0
+        }
+      },
+      "astra_pos_noise": {
+        "n": 64,
+        "success": 0.640625,
+        "by_height": {
+          "2": 0.5,
+          "5": 0.8125,
+          "10": 0.6875,
+          "15": 0.5625
+        }
+      },
+      "astra_pos_resid": {
+        "n": 64,
+        "success": 0.6875,
+        "by_height": {
+          "2": 0.6875,
+          "5": 0.8125,
+          "10": 0.6875,
+          "15": 0.5625
+        }
+      },
+      "astra_img_noise": {
+        "n": 64,
+        "success": 0.65625,
+        "by_height": {
+          "2": 0.5,
+          "5": 0.8125,
+          "10": 0.6875,
+          "15": 0.625
+        }
+      },
+      "astra_img_resid": {
+        "n": 64,
+        "success": 0.703125,
+        "by_height": {
+          "2": 0.5625,
+          "5": 0.8125,
+          "10": 0.8125,
+          "15": 0.625
+        }
+      }
+    },
+    "paired_all": {
+      "astra_pos_noise-astra_pos_resid": {
+        "n": 64,
+        "first": 0.640625,
+        "second": 0.6875,
+        "diff": -0.046875,
+        "ci": [
+          -0.125,
+          0.03125
+        ],
+        "only_first": 2,
+        "only_second": 5,
+        "p": 0.453125,
+        "verdict": "no clear difference"
+      },
+      "astra_img_noise-astra_img_resid": {
+        "n": 64,
+        "first": 0.65625,
+        "second": 0.703125,
+        "diff": -0.046875,
+        "ci": [
+          -0.109375,
+          0.0
+        ],
+        "only_first": 0,
+        "only_second": 3,
+        "p": 0.25,
+        "verdict": "no clear difference"
+      },
+      "noise_now-resid_now": {
+        "n": 64,
+        "first": 0.65625,
+        "second": 0.53125,
+        "diff": 0.125,
+        "ci": [
+          -0.046875,
+          0.296875
+        ],
+        "only_first": 19,
+        "only_second": 11,
+        "p": 0.20048842206597328,
+        "verdict": "first \u2265 second (non-inferior)"
+      },
+      "astra_pos_noise-pi0": {
+        "n": 64,
+        "first": 0.640625,
+        "second": 0.5,
+        "diff": 0.140625,
+        "ci": [
+          0.0625,
+          0.234375
+        ],
+        "only_first": 9,
+        "only_second": 0,
+        "p": 0.00390625,
+        "verdict": "first > second"
+      },
+      "astra_img_noise-pi0": {
+        "n": 64,
+        "first": 0.65625,
+        "second": 0.5,
+        "diff": 0.15625,
+        "ci": [
+          0.078125,
+          0.25
+        ],
+        "only_first": 10,
+        "only_second": 0,
+        "p": 0.001953125,
+        "verdict": "first > second"
+      },
+      "astra_pos_resid-pi0": {
+        "n": 64,
+        "first": 0.6875,
+        "second": 0.5,
+        "diff": 0.1875,
+        "ci": [
+          0.09375,
+          0.28125
+        ],
+        "only_first": 12,
+        "only_second": 0,
+        "p": 0.00048828125,
+        "verdict": "first > second"
+      },
+      "astra_img_resid-pi0": {
+        "n": 64,
+        "first": 0.703125,
+        "second": 0.5,
+        "diff": 0.203125,
+        "ci": [
+          0.109375,
+          0.3125
+        ],
+        "only_first": 13,
+        "only_second": 0,
+        "p": 0.000244140625,
+        "verdict": "first > second"
+      }
+    },
+    "paired_2\u20135 cm": {
+      "astra_pos_noise-astra_pos_resid": {
+        "n": 32,
+        "first": 0.65625,
+        "second": 0.75,
+        "diff": -0.09375,
+        "ci": [
+          -0.1875,
+          0.0
+        ],
+        "only_first": 0,
+        "only_second": 3,
+        "p": 0.25,
+        "verdict": "no clear difference"
+      },
+      "astra_img_noise-astra_img_resid": {
+        "n": 32,
+        "first": 0.65625,
+        "second": 0.6875,
+        "diff": -0.03125,
+        "ci": [
+          -0.09375,
+          0.0
+        ],
+        "only_first": 0,
+        "only_second": 1,
+        "p": 1.0,
+        "verdict": "first \u2265 second (non-inferior)"
+      },
+      "noise_now-resid_now": {
+        "n": 32,
+        "first": 0.65625,
+        "second": 0.90625,
+        "diff": -0.25,
+        "ci": [
+          -0.40625,
+          -0.125
+        ],
+        "only_first": 0,
+        "only_second": 8,
+        "p": 0.0078125,
+        "verdict": "second > first"
+      }
+    },
+    "paired_10\u201315 cm": {
+      "astra_pos_noise-astra_pos_resid": {
+        "n": 32,
+        "first": 0.625,
+        "second": 0.625,
+        "diff": 0.0,
+        "ci": [
+          -0.125,
+          0.125
+        ],
+        "only_first": 2,
+        "only_second": 2,
+        "p": 1.0,
+        "verdict": "no clear difference"
+      },
+      "astra_img_noise-astra_img_resid": {
+        "n": 32,
+        "first": 0.65625,
+        "second": 0.71875,
+        "diff": -0.0625,
+        "ci": [
+          -0.15625,
+          0.0
+        ],
+        "only_first": 0,
+        "only_second": 2,
+        "p": 0.5,
+        "verdict": "no clear difference"
+      },
+      "noise_now-resid_now": {
+        "n": 32,
+        "first": 0.65625,
+        "second": 0.15625,
+        "diff": 0.5,
+        "ci": [
+          0.25,
+          0.71875
+        ],
+        "only_first": 19,
+        "only_second": 3,
+        "p": 0.0008554458618164062,
+        "verdict": "first > second"
+      }
+    },
+    "sanity": {
+      "first_chunk_max_dev": 0.0,
+      "calls": 1202
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "frs_paper": {
+  "success": 26,
+  "n": 30
+ },
+ "map_dir": {
+  "success": 18,
+  "n": 30
+ },
+ "res_dir": {
+  "success": 23,
+  "n": 30
+ },
+ "map_dir - frs_paper": {
+  "only_first": 3,
+  "only_second": 11,
+  "p": 0.057373046875
+ },
+ "res_dir - frs_paper": {
+  "only_first": 3,
+  "only_second": 6,
+  "p": 0.5078125
+ },
+ "map_dir - res_dir": {
+  "only_first": 0,
+  "only_second": 5,
+  "p": 0.0625
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "args": {
+    "checkpoint": ".local/models/pi0-libero",
+    "out": "runs/noise_action_map/flow_inversion/1d_probe",
+    "sim_python": "~/miniforge3/envs/libero/bin/python",
+    "suite": "libero_90",
+    "task_id": 0,
+    "episodes": 15,
+    "max_states": 50,
+    "states_per_episode": 4,
+    "max_t": 400,
+    "seed": 0,
+    "batch": 1,
+    "num_steps": 10,
+    "fp_per_step": 5,
+    "unisteer_iters": 16,
+    "exec_steps": 10,
+    "advance_steps": null,
+    "directions": "+x,-x,+y,-y,+z,-z",
+    "alphas": "0.25,0.5",
+    "editors": "direct,inv:frs,inv:flowdagger,inv:unisteer",
+    "edit_mode": "offset",
+    "segment_steps": 5,
+    "pad_mode": "keep_base",
+    "save_videos": 2,
+    "no_exec": false
+  },
+  "task": "KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet",
+  "prompt": "close the top drawer of the cabinet",
+  "env_dim": 7,
+  "action_execution": "openpi_libero_passthrough_v1",
+  "directions": [
+    "+x",
+    "-x",
+    "+y",
+    "-y",
+    "+z",
+    "-z"
+  ],
+  "alphas": [
+    0.25,
+    0.5
+  ],
+  "editors": [
+    "direct",
+    "inv:frs",
+    "inv:flowdagger",
+    "inv:unisteer"
+  ],
+  "action_scale": null,
+  "branch_check": 0.0,
+  "exec_steps": 10,
+  "advance_steps": 10,
+  "H": 50,
+  "n_states": 50
+}

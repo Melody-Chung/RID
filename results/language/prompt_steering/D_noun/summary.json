@@ -1,0 +1,218 @@
+{
+  "58/open": {
+    "alphabet_soup_1/own": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.0
+    },
+    "alphabet_soup_1/suite": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.0
+    },
+    "cream_cheese_1/own": {
+      "alphabet_soup_1": 0.03125,
+      "cream_cheese_1": 0.625,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.34375
+    },
+    "cream_cheese_1/suite": {
+      "alphabet_soup_1": 0.0125,
+      "cream_cheese_1": 0.6125,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.375
+    },
+    "tomato_sauce_1/own": {
+      "alphabet_soup_1": 0.28125,
+      "cream_cheese_1": 0.19375,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.525
+    },
+    "tomato_sauce_1/suite": {
+      "alphabet_soup_1": 0.18125,
+      "cream_cheese_1": 0.21875,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.6
+    },
+    "ketchup_1/own": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.0
+    },
+    "ketchup_1/suite": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.0
+    },
+    "butter_1/own": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.0
+    },
+    "butter_1/suite": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0,
+      "butter_1": 0.0
+    }
+  },
+  "58/closed": {
+    "alphabet_soup_1/own": [
+      "none",
+      "cream_cheese_1",
+      "cream_cheese_1"
+    ],
+    "alphabet_soup_1/suite": [
+      "cream_cheese_1",
+      "cream_cheese_1",
+      "cream_cheese_1"
+    ],
+    "cream_cheese_1/own": [
+      "cream_cheese_1",
+      "butter_1",
+      "none"
+    ],
+    "cream_cheese_1/suite": [
+      "none",
+      "none",
+      "cream_cheese_1"
+    ],
+    "tomato_sauce_1/own": [
+      "none",
+      "none",
+      "none"
+    ],
+    "tomato_sauce_1/suite": [
+      "none",
+      "none",
+      "none"
+    ],
+    "ketchup_1/own": [
+      "alphabet_soup_1",
+      "alphabet_soup_1",
+      "alphabet_soup_1"
+    ],
+    "ketchup_1/suite": [
+      "alphabet_soup_1",
+      "alphabet_soup_1",
+      "alphabet_soup_1"
+    ],
+    "butter_1/own": [
+      "cream_cheese_1",
+      "cream_cheese_1",
+      "cream_cheese_1"
+    ],
+    "butter_1/suite": [
+      "cream_cheese_1",
+      "cream_cheese_1",
+      "cream_cheese_1"
+    ]
+  },
+  "46/open": {
+    "alphabet_soup_1/own": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0
+    },
+    "alphabet_soup_1/suite": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0
+    },
+    "cream_cheese_1/own": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0
+    },
+    "cream_cheese_1/suite": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0
+    },
+    "tomato_sauce_1/own": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0
+    },
+    "tomato_sauce_1/suite": {
+      "alphabet_soup_1": 1.0,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.0
+    },
+    "ketchup_1/own": {
+      "alphabet_soup_1": 0.96875,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.03125
+    },
+    "ketchup_1/suite": {
+      "alphabet_soup_1": 0.96875,
+      "cream_cheese_1": 0.0,
+      "tomato_sauce_1": 0.0,
+      "ketchup_1": 0.03125
+    }
+  },
+  "46/closed": {
+    "alphabet_soup_1/own": [
+      "none",
+      "none",
+      "tomato_sauce_1"
+    ],
+    "alphabet_soup_1/suite": [
+      "none",
+      "none",
+      "none"
+    ],
+    "cream_cheese_1/own": [
+      "alphabet_soup_1",
+      "alphabet_soup_1",
+      "none"
+    ],
+    "cream_cheese_1/suite": [
+      "alphabet_soup_1",
+      "alphabet_soup_1",
+      "alphabet_soup_1"
+    ],
+    "tomato_sauce_1/own": [
+      "alphabet_soup_1",
+      "alphabet_soup_1",
+      "none"
+    ],
+    "tomato_sauce_1/suite": [
+      "alphabet_soup_1",
+      "none",
+      "alphabet_soup_1"
+    ],
+    "ketchup_1/own": [
+      "none",
+      "none",
+      "none"
+    ],
+    "ketchup_1/suite": [
+      "none",
+      "none",
+      "none"
+    ]
+  }
+}

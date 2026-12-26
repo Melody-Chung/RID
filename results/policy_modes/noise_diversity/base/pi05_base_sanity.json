@@ -1,0 +1,11 @@
+{
+  "config": "pi05_droid",
+  "name": "pi05_base",
+  "checkpoint": ".local/models/pi05-base",
+  "H": 15,
+  "N": 184,
+  "K": 64,
+  "elapsed_s": 2822.989445113999,
+  "det_max": 0.0,
+  "first_action_cos_median": 0.6804413128773192
+}

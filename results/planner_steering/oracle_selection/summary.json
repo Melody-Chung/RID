@@ -1,0 +1,329 @@
+{
+ "success": {
+  "46/pi0": [
+   2,
+   10
+  ],
+  "46/pass8_any": [
+   6,
+   10
+  ],
+  "46/greedy_noise": [
+   5,
+   10
+  ],
+  "46/oracle_noise": [
+   10,
+   10
+  ],
+  "46/oracle_resid": [
+   8,
+   10
+  ],
+  "58/pi0": [
+   0,
+   10
+  ],
+  "58/pass8_any": [
+   0,
+   10
+  ],
+  "58/oracle_noise": [
+   0,
+   10
+  ],
+  "58/oracle_resid": [
+   0,
+   10
+  ]
+ },
+ "verdict": "ROOM FROM SEARCH, NOT NOISE: both oracles >= pi0 + 6, within 3 of each other",
+ "per_state": {
+  "46": {
+   "100": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "greedy_noise": false,
+    "oracle_noise": true,
+    "oracle_resid": true
+   },
+   "101": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "greedy_noise": true,
+    "oracle_noise": true,
+    "oracle_resid": true
+   },
+   "102": {
+    "pi0": false,
+    "pass8": 3,
+    "n": 8,
+    "greedy_noise": true,
+    "oracle_noise": true,
+    "oracle_resid": true
+   },
+   "103": {
+    "pi0": false,
+    "pass8": 1,
+    "n": 8,
+    "greedy_noise": false,
+    "oracle_noise": true,
+    "oracle_resid": true
+   },
+   "104": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "greedy_noise": false,
+    "oracle_noise": true,
+    "oracle_resid": true
+   },
+   "105": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "greedy_noise": false,
+    "oracle_noise": true,
+    "oracle_resid": false
+   },
+   "106": {
+    "pi0": false,
+    "pass8": 1,
+    "n": 8,
+    "greedy_noise": true,
+    "oracle_noise": true,
+    "oracle_resid": false
+   },
+   "107": {
+    "pi0": true,
+    "pass8": 4,
+    "n": 8,
+    "greedy_noise": true,
+    "oracle_noise": true,
+    "oracle_resid": true
+   },
+   "108": {
+    "pi0": true,
+    "pass8": 8,
+    "n": 8,
+    "greedy_noise": true,
+    "oracle_noise": true,
+    "oracle_resid": true
+   },
+   "109": {
+    "pi0": false,
+    "pass8": 1,
+    "n": 8,
+    "greedy_noise": false,
+    "oracle_noise": true,
+    "oracle_resid": true
+   }
+  },
+  "58": {
+   "100": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   },
+   "101": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   },
+   "102": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   },
+   "103": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   },
+   "104": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   },
+   "105": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   },
+   "106": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   },
+   "107": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   },
+   "108": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   },
+   "109": {
+    "pi0": false,
+    "pass8": 0,
+    "n": 8,
+    "oracle_noise": false,
+    "oracle_resid": false
+   }
+  }
+ },
+ "failures": {
+  "pi0": {
+   "held, not placed": 1,
+   "reached, never held": 2,
+   "never reached the object": 15
+  },
+  "oracle_resid": {
+   "reached, never held": 1,
+   "never reached the object": 11
+  },
+  "greedy_noise": {
+   "knocked before any hold": 2,
+   "never reached the object": 1,
+   "reached, never held": 2
+  },
+  "oracle_noise": {
+   "never reached the object": 9,
+   "knocked before any hold": 1
+  }
+ },
+ "chunks": {
+  "oracle_noise/far from object": {
+   "n": 533,
+   "changed": 0.8780487804878049,
+   "jump": 0.0,
+   "gain_median": 0.5570000000000022,
+   "spread_median": 1.5730000000000004
+  },
+  "oracle_noise/near object": {
+   "n": 128,
+   "changed": 0.8671875,
+   "jump": 0.0703125,
+   "gain_median": 0.4979999999999998,
+   "spread_median": 2.519000000000001
+  },
+  "oracle_noise/holding": {
+   "n": 68,
+   "changed": 0.6176470588235294,
+   "jump": 0.1323529411764706,
+   "gain_median": 0.08400000000000318,
+   "spread_median": 0.9179999999999922
+  },
+  "oracle_noise/all": {
+   "n": 729,
+   "changed": 0.8518518518518519,
+   "jump": 0.024691358024691357,
+   "gain_median": 0.5160000000000053,
+   "spread_median": 1.681
+  },
+  "oracle_resid/far from object": {
+   "n": 562,
+   "changed": 0.9448398576512456,
+   "jump": 0.0,
+   "gain_median": 0.41300000000000026,
+   "spread_median": 1.0250000000000004
+  },
+  "oracle_resid/near object": {
+   "n": 170,
+   "changed": 0.9176470588235294,
+   "jump": 0.029411764705882353,
+   "gain_median": 0.4189999999999996,
+   "spread_median": 1.684000000000001
+  },
+  "oracle_resid/holding": {
+   "n": 58,
+   "changed": 0.6206896551724138,
+   "jump": 0.10344827586206896,
+   "gain_median": 0.10549999999999926,
+   "spread_median": 0.4760000000000062
+  },
+  "oracle_resid/all": {
+   "n": 790,
+   "changed": 0.9151898734177215,
+   "jump": 0.013924050632911392,
+   "gain_median": 0.38800000000000523,
+   "spread_median": 1.0740000000000003
+  },
+  "greedy_noise/far from object": {
+   "n": 76,
+   "changed": 0.881578947368421,
+   "jump": 0.0,
+   "gain_median": 0.27800000000000047,
+   "spread_median": 0.7129999999999974
+  },
+  "greedy_noise/near object": {
+   "n": 266,
+   "changed": 0.8383458646616542,
+   "jump": 0.0,
+   "gain_median": 0.2625000000000002,
+   "spread_median": 0.8494999999999959
+  },
+  "greedy_noise/holding": {
+   "n": 37,
+   "changed": 0.7837837837837838,
+   "jump": 0.02702702702702703,
+   "gain_median": 0.19849999999999568,
+   "spread_median": 0.5229999999999961
+  },
+  "greedy_noise/all": {
+   "n": 379,
+   "changed": 0.841688654353562,
+   "jump": 0.002638522427440633,
+   "gain_median": 0.25450000000000195,
+   "spread_median": 0.7740000000000009
+  }
+ },
+ "sanity": {
+  "libero_90_46": {
+   "determinism": 0.0,
+   "batched_vs_single": 0.0,
+   "replay": 0.0
+  },
+  "libero_90_58": {
+   "determinism": 0.0,
+   "batched_vs_single": 0.0,
+   "replay": 0.0
+  }
+ },
+ "sync_max": 0.0,
+ "k1_vs_pi0": {},
+ "typ": {
+  "pass8": 1.0007247549295424,
+  "oracle_noise": 0.9996014255285264,
+  "oracle_resid": 0.9932612484693527,
+  "greedy_noise": 1.0037218773365022
+ },
+ "seconds": {
+  "pass8": 86.96963305149984,
+  "oracle_noise": 364.35351723999884,
+  "oracle_resid": 369.38174254149635,
+  "greedy_noise": 113.35710896649107
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "58/lateral": {
+    "n": 5,
+    "lifted": 1,
+    "labels": {
+      "lateral": 5
+    },
+    "correct": 5,
+    "tilt": 3.242910453408247,
+    "entry": -0.1396775245666504,
+    "pushed_median": 1.9893895099958174,
+    "pushed_max": 2.0868564763770205,
+    "unreached": {
+      "approach": 1
+    }
+  },
+  "58/top": {
+    "n": 5,
+    "lifted": 5,
+    "labels": {
+      "top": 5
+    },
+    "correct": 5,
+    "tilt": 3.3701248583424577,
+    "entry": 12.674564123153687,
+    "pushed_median": 4.8673240356184374e-08,
+    "pushed_max": 4.867324211632117e-08,
+    "unreached": {}
+  },
+  "46/lateral": {
+    "n": 5,
+    "lifted": 5,
+    "labels": {
+      "lateral": 5
+    },
+    "correct": 5,
+    "tilt": 3.1500636870199,
+    "entry": -0.06951391696929932,
+    "pushed_median": 1.2505512408376805e-11,
+    "pushed_max": 1.2507778579159121e-11,
+    "unreached": {}
+  },
+  "46/top": {
+    "n": 5,
+    "lifted": 5,
+    "labels": {
+      "top": 5
+    },
+    "correct": 5,
+    "tilt": 3.1616517922965657,
+    "entry": 12.464037537574768,
+    "pushed_median": 1.2505512408376805e-11,
+    "pushed_max": 1.2507778579159121e-11,
+    "unreached": {}
+  }
+}

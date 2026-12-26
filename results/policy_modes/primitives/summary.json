@@ -1,0 +1,474 @@
+{
+  "states": 1019,
+  "horizon": 8,
+  "A_real": {
+    "count": 41,
+    "fraction": 0.040235525024533855,
+    "pairs": [
+      [
+        "grasp vs away",
+        8
+      ],
+      [
+        "away vs grasp",
+        7
+      ],
+      [
+        "grasp vs approach",
+        6
+      ],
+      [
+        "away vs approach",
+        4
+      ],
+      [
+        "approach vs away",
+        4
+      ],
+      [
+        "descend vs grasp",
+        4
+      ],
+      [
+        "release vs lower",
+        2
+      ],
+      [
+        "release vs away",
+        1
+      ]
+    ],
+    "examples": [
+      {
+        "task": 33,
+        "driver": "oracle",
+        "seed": 102,
+        "t": 8,
+        "pair": "away vs approach",
+        "shares": [
+          0.71875,
+          0.28125
+        ],
+        "gap_cm": 0.8839603433274311
+      },
+      {
+        "task": 33,
+        "driver": "oracle",
+        "seed": 102,
+        "t": 24,
+        "pair": "approach vs away",
+        "shares": [
+          0.75,
+          0.21875
+        ],
+        "gap_cm": 2.5664659258343647
+      },
+      {
+        "task": 33,
+        "driver": "oracle",
+        "seed": 102,
+        "t": 32,
+        "pair": "away vs approach",
+        "shares": [
+          0.5,
+          0.5
+        ],
+        "gap_cm": 2.0757680852685554
+      },
+      {
+        "task": 33,
+        "driver": "oracle",
+        "seed": 103,
+        "t": 40,
+        "pair": "away vs approach",
+        "shares": [
+          0.4375,
+          0.375
+        ],
+        "gap_cm": 1.1308555028312792
+      },
+      {
+        "task": 33,
+        "driver": "oracle",
+        "seed": 104,
+        "t": 32,
+        "pair": "approach vs away",
+        "shares": [
+          0.4375,
+          0.34375
+        ],
+        "gap_cm": 2.1370289128694346
+      },
+      {
+        "task": 33,
+        "driver": "pi0",
+        "seed": 101,
+        "t": 112,
+        "pair": "grasp vs away",
+        "shares": [
+          0.71875,
+          0.28125
+        ],
+        "gap_cm": 0.21269986066014931
+      },
+      {
+        "task": 33,
+        "driver": "pi0",
+        "seed": 102,
+        "t": 96,
+        "pair": "grasp vs away",
+        "shares": [
+          0.5,
+          0.375
+        ],
+        "gap_cm": 0.05640733669496197
+      },
+      {
+        "task": 33,
+        "driver": "pi0",
+        "seed": 103,
+        "t": 144,
+        "pair": "grasp vs away",
+        "shares": [
+          0.59375,
+          0.34375
+        ],
+        "gap_cm": 0.06834399042668222
+      },
+      {
+        "task": 33,
+        "driver": "pi0",
+        "seed": 103,
+        "t": 280,
+        "pair": "away vs grasp",
+        "shares": [
+          0.71875,
+          0.28125
+        ],
+        "gap_cm": 2.3433958351228314
+      },
+      {
+        "task": 33,
+        "driver": "pi0",
+        "seed": 104,
+        "t": 224,
+        "pair": "grasp vs approach",
+        "shares": [
+          0.65625,
+          0.34375
+        ],
+        "gap_cm": 1.5114440368793387
+      },
+      {
+        "task": 33,
+        "driver": "pi0",
+        "seed": 104,
+        "t": 280,
+        "pair": "grasp vs approach",
+        "shares": [
+          0.59375,
+          0.40625
+        ],
+        "gap_cm": 1.4227832336745005
+      },
+      {
+        "task": 46,
+        "driver": "oracle",
+        "seed": 101,
+        "t": 116,
+        "pair": "release vs away",
+        "shares": [
+          0.78125,
+          0.21875
+        ],
+        "gap_cm": 1.4738434001103873
+      },
+      {
+        "task": 46,
+        "driver": "oracle",
+        "seed": 102,
+        "t": 108,
+        "pair": "release vs idle",
+        "shares": [
+          0.46875,
+          0.40625
+        ],
+        "gap_cm": 1.4640007951347496
+      },
+      {
+        "task": 46,
+        "driver": "pi0",
+        "seed": 100,
+        "t": 184,
+        "pair": "release vs lower",
+        "shares": [
+          0.5625,
+          0.375
+        ],
+        "gap_cm": 1.3767450279452302
+      },
+      {
+        "task": 46,
+        "driver": "pi0",
+        "seed": 100,
+        "t": 192,
+        "pair": "release vs lower",
+        "shares": [
+          0.4375,
+          0.375
+        ],
+        "gap_cm": 1.7720002920695666
+      },
+      {
+        "task": 46,
+        "driver": "pi0",
+        "seed": 100,
+        "t": 256,
+        "pair": "away vs release",
+        "shares": [
+          0.34375,
+          0.34375
+        ],
+        "gap_cm": 2.8946272495502887
+      },
+      {
+        "task": 46,
+        "driver": "pi0",
+        "seed": 100,
+        "t": 288,
+        "pair": "grasp vs away",
+        "shares": [
+          0.6875,
+          0.3125
+        ],
+        "gap_cm": 0.831879736198191
+      },
+      {
+        "task": 46,
+        "driver": "pi0",
+        "seed": 101,
+        "t": 48,
+        "pair": "descend vs grasp",
+        "shares": [
+          0.75,
+          0.25
+        ],
+        "gap_cm": 0.670643684739839
+      },
+      {
+        "task": 46,
+        "driver": "pi0",
+        "seed": 101,
+        "t": 152,
+        "pair": "lift vs away",
+        "shares": [
+          0.5,
+          0.5
+        ],
+        "gap_cm": 2.235392097958539
+      },
+      {
+        "task": 46,
+        "driver": "pi0",
+        "seed": 102,
+        "t": 136,
+        "pair": "descend vs grasp",
+        "shares": [
+          0.71875,
+          0.25
+        ],
+        "gap_cm": 1.100388520864627
+      }
+    ]
+  },
+  "A": {
+    "states_with_multiple_primitives": 382,
+    "fraction": 0.3748773307163886,
+    "majority_share_median": 1.0,
+    "top_pairs": [
+      [
+        "approach vs away",
+        67
+      ],
+      [
+        "away vs approach",
+        63
+      ],
+      [
+        "away vs idle",
+        56
+      ],
+      [
+        "descend vs away",
+        42
+      ],
+      [
+        "idle vs away",
+        27
+      ],
+      [
+        "descend vs grasp",
+        16
+      ],
+      [
+        "grasp vs away",
+        15
+      ],
+      [
+        "approach vs idle",
+        13
+      ]
+    ],
+    "by_task_driver": {
+      "33/oracle": [
+        71,
+        40
+      ],
+      "33/pi0": [
+        228,
+        82
+      ],
+      "46/oracle": [
+        117,
+        30
+      ],
+      "46/pi0": [
+        223,
+        104
+      ],
+      "58/oracle": [
+        152,
+        46
+      ],
+      "58/pi0": [
+        228,
+        80
+      ]
+    },
+    "label_counts": {
+      "away": 11346,
+      "approach": 8373,
+      "idle": 1150,
+      "grasp": 1241,
+      "descend": 5330,
+      "lift": 1261,
+      "carry": 2358,
+      "lower": 1092,
+      "release": 457
+    }
+  },
+  "B": {
+    "pc1_sd_cm_median": 0.5416199040389517,
+    "pc1_sd_cm_p90": 1.0529289463854203,
+    "pc1_var_fraction_median": 0.6992781972176371,
+    "abs_cos_pc1_vs_mean_motion_median": 0.8499210355735997,
+    "share_pc1_along_motion": 0.5451776649746193,
+    "mean_motion_cm_median": 4.469421222156376
+  },
+  "C": {
+    "early7": {
+      "directions": {
+        "away": {
+          "states": 276,
+          "split_half_cos": 0.614606020631943,
+          "mean_pairwise_cos": 0.019977901895998025
+        },
+        "approach": {
+          "states": 156,
+          "split_half_cos": 0.7131756276664978,
+          "mean_pairwise_cos": 0.04424607093123191
+        },
+        "idle": {
+          "states": 113,
+          "split_half_cos": 0.6704815124927833,
+          "mean_pairwise_cos": 0.006003274929659104
+        },
+        "grasp": {
+          "states": 51,
+          "split_half_cos": 0.8182199743717836,
+          "mean_pairwise_cos": 0.42040728400735294
+        },
+        "descend": {
+          "states": 54,
+          "split_half_cos": 0.9570388064296125,
+          "mean_pairwise_cos": 0.3764118698408019
+        },
+        "carry": {
+          "states": 16,
+          "split_half_cos": 0.572287346423442,
+          "mean_pairwise_cos": 0.2946101506551107
+        },
+        "lift": {
+          "states": 12,
+          "split_half_cos": 0.8749366252724545,
+          "mean_pairwise_cos": 0.5143001440799597
+        },
+        "lower": {
+          "states": 20,
+          "split_half_cos": 0.9579435974644781,
+          "mean_pairwise_cos": 0.30975779483192845
+        },
+        "release": {
+          "states": 15,
+          "split_half_cos": 0.873970775857955,
+          "mean_pairwise_cos": 0.501586187453497
+        }
+      },
+      "loso_accuracy": 0.5166884816753927,
+      "majority_baseline": 0.7886943717277487,
+      "n_test": 12224
+    },
+    "full": {
+      "directions": {
+        "away": {
+          "states": 276,
+          "split_half_cos": 0.01212477144585782,
+          "mean_pairwise_cos": 0.00029033474928462615
+        },
+        "approach": {
+          "states": 156,
+          "split_half_cos": 0.05136434969272549,
+          "mean_pairwise_cos": 0.001240665760781767
+        },
+        "idle": {
+          "states": 113,
+          "split_half_cos": 0.13907805454635686,
+          "mean_pairwise_cos": 0.003336174599590856
+        },
+        "grasp": {
+          "states": 51,
+          "split_half_cos": 0.0894229001691814,
+          "mean_pairwise_cos": 0.007602114209941789
+        },
+        "descend": {
+          "states": 54,
+          "split_half_cos": 0.04202868955282812,
+          "mean_pairwise_cos": 0.005677813004147832
+        },
+        "carry": {
+          "states": 16,
+          "split_half_cos": -0.005423492292947101,
+          "mean_pairwise_cos": -0.0001546621322631836
+        },
+        "lift": {
+          "states": 12,
+          "split_half_cos": 0.024478879872781068,
+          "mean_pairwise_cos": 0.0039695392955433235
+        },
+        "lower": {
+          "states": 20,
+          "split_half_cos": 0.007966438096478089,
+          "mean_pairwise_cos": 0.005050051839728105
+        },
+        "release": {
+          "states": 15,
+          "split_half_cos": 0.19789656604966657,
+          "mean_pairwise_cos": 0.011552610851469493
+        }
+      },
+      "loso_accuracy": 0.4793030104712042,
+      "majority_baseline": 0.7886943717277487,
+      "n_test": 12224
+    }
+  }
+}

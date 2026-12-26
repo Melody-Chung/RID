@@ -1,0 +1,585 @@
+{
+  "args": {
+    "checkpoint": ".local/models/pi0-libero",
+    "sim_python": "~/miniforge3/envs/libero/bin/python",
+    "out": "runs/planner_steering/vlm_planner/sol61_q58_direct",
+    "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+    "suite": "libero_90",
+    "task_ids": "58",
+    "episodes": 3,
+    "seed": 100,
+    "max_t": 400,
+    "planner": "codex",
+    "llm_model": "gpt-6.1-sol",
+    "llm_effort": "low",
+    "script": "",
+    "steer": "direct",
+    "no_objects": false,
+    "max_seg_steps": 25,
+    "max_units": 0.6,
+    "refine": 5,
+    "no_zero_leak": false,
+    "solve": "rows",
+    "grip_latch": true,
+    "adapt": true,
+    "baseline_steps": 10,
+    "max_llm_calls": 60,
+    "history": 6,
+    "batch": 1,
+    "num_steps": 10,
+    "gif_stride": 2,
+    "task_list": [
+      58
+    ],
+    "task_id": 58
+  },
+  "results": [
+    {
+      "seed": 100,
+      "success": false,
+      "steps": 400,
+      "llm_calls": 23,
+      "commands": [
+        {
+          "t": 0,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.8,
+          "text": "-x,-y strong grip=open long until above ketchup_1",
+          "thought": "Move above the ketchup with the gripper open before descending."
+        },
+        {
+          "t": 24,
+          "direction": [
+            "-x",
+            "+y"
+          ],
+          "level": 0.8,
+          "text": "-x,+y strong grip=open long until above ketchup_1",
+          "thought": "Move above the ketchup before descending."
+        },
+        {
+          "t": 48,
+          "direction": [
+            "+x",
+            "-y"
+          ],
+          "level": 0.4,
+          "text": "+x,-y moderate grip=open long until above ketchup_1",
+          "thought": "Move right toward the ketchup while correcting slightly toward its y position; stay open for alignment."
+        },
+        {
+          "t": 72,
+          "direction": [
+            "+y"
+          ],
+          "level": 0.4,
+          "text": "+y moderate grip=open long until above ketchup_1",
+          "thought": "Move above the ketchup's new position before descending to grasp."
+        },
+        {
+          "t": 96,
+          "direction": [
+            "-y"
+          ],
+          "level": 0.8,
+          "text": "-y strong grip=open long until above ketchup_1",
+          "thought": "Align with the ketchup's new position before descending."
+        },
+        {
+          "t": 104,
+          "direction": [
+            "down"
+          ],
+          "level": 0.4,
+          "text": "down moderate grip=open short",
+          "thought": "Hand is aligned above ketchup; descend to grasp height while keeping fingers open."
+        },
+        {
+          "t": 112,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=close short",
+          "thought": "The hand is aligned with the ketchup and near grasp height; close the gripper to secure it."
+        },
+        {
+          "t": 120,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=keep long",
+          "thought": "Ketchup is grasped. Lift clear of the tray before moving horizontally."
+        },
+        {
+          "t": 144,
+          "direction": [
+            "down"
+          ],
+          "level": 0.8,
+          "text": "down strong grip=open long",
+          "thought": "Hand is above the ketchup's new position but empty. Open and descend to regrasp."
+        },
+        {
+          "t": 168,
+          "direction": [
+            "-x",
+            "down"
+          ],
+          "level": 0.2,
+          "text": "-x,down slight grip=open short",
+          "thought": "The hand is slightly above and beside the ketchup. Lower and shift toward its center before closing."
+        },
+        {
+          "t": 176,
+          "direction": [
+            "down"
+          ],
+          "level": 0.8,
+          "text": "down strong grip=open short",
+          "thought": "The hand is above the ketchup but still too high; counter pi0's upward motion and descend before closing."
+        },
+        {
+          "t": 184,
+          "direction": [
+            "-x",
+            "down"
+          ],
+          "level": 0.4,
+          "text": "-x,down moderate grip=open short until above ketchup_1",
+          "thought": "Shift toward the ketchup and lower slightly before closing; the previous grasp did not hold it."
+        },
+        {
+          "t": 192,
+          "direction": [
+            "-x",
+            "+y"
+          ],
+          "level": 0.8,
+          "text": "-x,+y strong grip=open long until above ketchup_1",
+          "thought": "The hand remains slightly offset from the ketchup; correct horizontally before closing."
+        },
+        {
+          "t": 200,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=close short",
+          "thought": "The hand is centered over the ketchup and near grasp height. Close the fingers to secure it."
+        },
+        {
+          "t": 208,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=keep long",
+          "thought": "Ketchup appears grasped. Lift well above the tray before carrying it horizontally."
+        },
+        {
+          "t": 232,
+          "direction": [
+            "-x",
+            "+y"
+          ],
+          "level": 0.8,
+          "text": "-x,+y strong grip=open long until above ketchup_1",
+          "thought": "The ketchup was not lifted. Reopen and align above its new position before descending."
+        },
+        {
+          "t": 256,
+          "direction": [
+            "+x",
+            "-y"
+          ],
+          "level": 0.8,
+          "text": "+x,-y strong grip=open long until above ketchup_1",
+          "thought": "Approach the ketchup's new position while staying above it."
+        },
+        {
+          "t": 280,
+          "direction": [
+            "-x",
+            "+y"
+          ],
+          "level": 0.8,
+          "text": "-x,+y strong grip=open long until above ketchup_1",
+          "thought": "Move toward the ketchup's new position while staying above it."
+        },
+        {
+          "t": 304,
+          "direction": [
+            "-y"
+          ],
+          "level": 0.4,
+          "text": "-y moderate grip=open long until above ketchup_1",
+          "thought": "Align above the ketchup\u2019s new position before descending."
+        },
+        {
+          "t": 328,
+          "direction": [
+            "+y",
+            "up"
+          ],
+          "level": 0.8,
+          "text": "+y,up strong grip=open long until above ketchup_1",
+          "thought": "Move above the ketchup\u2019s new position while lifting slightly to avoid another bump."
+        },
+        {
+          "t": 352,
+          "direction": [
+            "-y",
+            "down"
+          ],
+          "level": 0.4,
+          "text": "-y,down moderate grip=open long until above ketchup_1",
+          "thought": "Move over the ketchup while descending toward grasp height."
+        },
+        {
+          "t": 368,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=close short",
+          "thought": "Hand is aligned over ketchup and close to grasp height; close now, then lift."
+        },
+        {
+          "t": 376,
+          "direction": [
+            "+x",
+            "+y",
+            "up"
+          ],
+          "level": 0.8,
+          "text": "+x,+y,up strong grip=keep long until above wooden_tray_1",
+          "thought": "Ketchup is grasped. Lift while moving toward the tray, keeping the grip closed."
+        }
+      ],
+      "elapsed_s": 185.72525161399972
+    },
+    {
+      "seed": 101,
+      "success": false,
+      "steps": 400,
+      "llm_calls": 19,
+      "commands": [
+        {
+          "t": 0,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.8,
+          "text": "-x,-y strong grip=open long until above ketchup_1",
+          "thought": "Move above the ketchup while keeping the gripper open."
+        },
+        {
+          "t": 24,
+          "direction": [
+            "+y"
+          ],
+          "level": 0.8,
+          "text": "+y strong grip=open long until above ketchup_1",
+          "thought": "Move above the ketchup before descending."
+        },
+        {
+          "t": 48,
+          "direction": [
+            "-y"
+          ],
+          "level": 0.4,
+          "text": "-y moderate grip=open long until above ketchup_1",
+          "thought": "Move above the ketchup before descending to grasp it."
+        },
+        {
+          "t": 72,
+          "direction": [
+            "-x",
+            "+y"
+          ],
+          "level": 0.4,
+          "text": "-x,+y moderate grip=open long until above ketchup_1",
+          "thought": "Align above the ketchup\u2019s new position before descending."
+        },
+        {
+          "t": 96,
+          "direction": [
+            "-y",
+            "up"
+          ],
+          "level": 0.4,
+          "text": "-y,up moderate grip=open long until above ketchup_1",
+          "thought": "Ketchup was bumped; rise while approaching its new position before descending to grasp."
+        },
+        {
+          "t": 112,
+          "direction": [
+            "+x",
+            "down"
+          ],
+          "level": 0.2,
+          "text": "+x,down slight grip=open short",
+          "thought": "The hand is horizontally aligned with the ketchup; descend to grasp height while correcting slightly toward it."
+        },
+        {
+          "t": 120,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=close short",
+          "thought": "The hand is close to ketchup height and aligned for grasping; close the fingers before lifting."
+        },
+        {
+          "t": 128,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=keep long",
+          "thought": "The gripper holds the ketchup. Lift it well above the tray before moving horizontally."
+        },
+        {
+          "t": 152,
+          "direction": [
+            "down"
+          ],
+          "level": 0.8,
+          "text": "down strong grip=open long",
+          "thought": "The ketchup slipped and the hand is now above its new position. Open and descend to regrasp."
+        },
+        {
+          "t": 176,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.4,
+          "text": "-x,-y moderate grip=open long until above ketchup_1",
+          "thought": "Align over ketchup's new position before descending to grasp."
+        },
+        {
+          "t": 200,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.2,
+          "text": "-x,-y slight grip=open long until above ketchup_1",
+          "thought": "Align over the ketchup's new position before descending to grasp."
+        },
+        {
+          "t": 224,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.4,
+          "text": "-x,-y moderate grip=open long until above ketchup_1",
+          "thought": "The hand is close but still offset from the ketchup. Strengthen the horizontal correction before closing."
+        },
+        {
+          "t": 248,
+          "direction": [
+            "-y"
+          ],
+          "level": 0.8,
+          "text": "-y strong grip=open long until above ketchup_1",
+          "thought": "Align with the ketchup's new position before closing; push mostly toward -y to overcome the remaining offset."
+        },
+        {
+          "t": 272,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.8,
+          "text": "-x,-y strong grip=open long until above ketchup_1",
+          "thought": "Align with the ketchup before closing; the hand is already near its height."
+        },
+        {
+          "t": 296,
+          "direction": [
+            "-y"
+          ],
+          "level": 0.2,
+          "text": "-y slight grip=close short",
+          "thought": "Ketchup is near the open fingers at grasp height; close now before lifting."
+        },
+        {
+          "t": 304,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=keep long",
+          "thought": "Ketchup appears grasped. Lift clear of the table before carrying toward the tray."
+        },
+        {
+          "t": 328,
+          "direction": [
+            "+x",
+            "+y"
+          ],
+          "level": 0.8,
+          "text": "+x,+y strong grip=keep long until above wooden_tray_1",
+          "thought": "Ketchup rose with the hand and is held. The hand is already over 20 cm above the tray; push strongly toward the tray while keeping the grip closed."
+        },
+        {
+          "t": 352,
+          "direction": [
+            "+x",
+            "+y"
+          ],
+          "level": 1.2,
+          "text": "+x,+y more grip=keep long until above wooden_tray_1",
+          "thought": "Ketchup is held at carrying height. Increase the successful diagonal push toward the tray."
+        },
+        {
+          "t": 376,
+          "direction": [
+            "+x",
+            "+y"
+          ],
+          "level": 1.2,
+          "text": "+x,+y more grip=keep long until above wooden_tray_1",
+          "thought": "Ketchup is held at carrying height. Continue strongly toward the tray and stop when aligned."
+        }
+      ],
+      "elapsed_s": 154.13501309399726
+    },
+    {
+      "seed": 102,
+      "success": true,
+      "steps": 176,
+      "llm_calls": 14,
+      "commands": [
+        {
+          "t": 0,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.8,
+          "text": "-x,-y strong grip=open long until above ketchup_1",
+          "thought": "Move above the ketchup while keeping the gripper open."
+        },
+        {
+          "t": 24,
+          "direction": [
+            "-x",
+            "+y"
+          ],
+          "level": 0.8,
+          "text": "-x,+y strong grip=open long until above ketchup_1",
+          "thought": "Move above the ketchup before descending to grasp it."
+        },
+        {
+          "t": 32,
+          "direction": [
+            "down"
+          ],
+          "level": 0.4,
+          "text": "down moderate grip=open medium",
+          "thought": "The hand is above the ketchup with the gripper open; descend to its grasp height."
+        },
+        {
+          "t": 48,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=open short",
+          "thought": "Ketchup was bumped; rise before approaching its new position."
+        },
+        {
+          "t": 56,
+          "direction": [
+            "down"
+          ],
+          "level": 0.8,
+          "text": "down strong grip=open short",
+          "thought": "Aligned above the ketchup's new position; descend to grasp height while limiting drift."
+        },
+        {
+          "t": 64,
+          "direction": [
+            "-x"
+          ],
+          "level": 0.8,
+          "text": "-x strong grip=open long until above ketchup_1",
+          "thought": "Re-align over the ketchup's new position before descending."
+        },
+        {
+          "t": 72,
+          "direction": [
+            "down"
+          ],
+          "level": 0.4,
+          "text": "down moderate grip=open short",
+          "thought": "Hand is above the ketchup at its new position; descend to grasp height while keeping the gripper open."
+        },
+        {
+          "t": 80,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=close short",
+          "thought": "Hand is aligned with ketchup and close to grasp height; close the gripper before lifting."
+        },
+        {
+          "t": 88,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=keep long",
+          "thought": "Ketchup is grasped. Lift it well above the tray before carrying horizontally."
+        },
+        {
+          "t": 112,
+          "direction": [
+            "+x",
+            "+y"
+          ],
+          "level": 0.4,
+          "text": "+x,+y moderate grip=keep long until above wooden_tray_1",
+          "thought": "Ketchup is held and high enough above the tray. Move toward the tray while keeping the grasp."
+        },
+        {
+          "t": 136,
+          "direction": [
+            "down"
+          ],
+          "level": 0.2,
+          "text": "down slight grip=keep medium",
+          "thought": "Ketchup is held above the tray. Descend while keeping the grasp before releasing."
+        },
+        {
+          "t": 152,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.2,
+          "text": "-x,-y slight grip=keep long until above wooden_tray_1",
+          "thought": "Ketchup is held above the tray but slightly off center. Align horizontally before lowering and releasing."
+        },
+        {
+          "t": 160,
+          "direction": [
+            "down"
+          ],
+          "level": 0.4,
+          "text": "down moderate grip=keep short",
+          "thought": "Ketchup is held above the tray. Lower it before releasing."
+        },
+        {
+          "t": 168,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=open short",
+          "thought": "The ketchup is held over the tray with its base near the tray floor. Release it now."
+        }
+      ],
+      "elapsed_s": 102.40052401600406
+    }
+  ]
+}

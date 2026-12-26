@@ -1,0 +1,252 @@
+{
+  "probe": "runs/noise_action_map/flow_inversion/1d_probe/probe.npz",
+  "task": "KITCHEN_SCENE10_close_the_top_drawer_of_the_cabinet",
+  "exec_steps": 10,
+  "H": 50,
+  "states": 50,
+  "episodes": 13,
+  "direct_hit_rate": 0.9733333333333334,
+  "rows": [
+    {
+      "editor": "inv:frs",
+      "method": "FRS (reverse Euler)",
+      "subset": "none (A_base)",
+      "n": 50,
+      "mse_full": 0.002356289050137893,
+      "mse_full_ci95": [
+        0.0005146658148159906,
+        0.0049139516700662566
+      ],
+      "mse_exec": 0.00031108781222346447,
+      "mse_exec_ci95": [
+        0.00024181087601830061,
+        0.0003853475865421748
+      ],
+      "diff_rate_full": 0.06786209748434571,
+      "diff_rate_full_ci95": [
+        0.04537799644141396,
+        0.09471428085481147
+      ],
+      "diff_rate_exec": 0.03916052362239577,
+      "diff_rate_exec_ci95": [
+        0.035335397495826634,
+        0.04297560106460793
+      ],
+      "mse_by_dims": {
+        "xyz": 0.0006213498660267082,
+        "rot": 0.00016483282008533093,
+        "grip": 0.014135475292629129
+      },
+      "latency_ms": 172.88700098463428,
+      "hit_rate": null,
+      "hit_ci95": null,
+      "relative_to_direct": null,
+      "relative_to_direct_ci95": null
+    },
+    {
+      "editor": "inv:frs",
+      "method": "FRS (reverse Euler)",
+      "subset": "edited (A_ref)",
+      "n": 600,
+      "mse_full": 0.004482996240853005,
+      "mse_full_ci95": [
+        0.0031398311010531425,
+        0.006138278249889773
+      ],
+      "mse_exec": 0.0028970288102066716,
+      "mse_exec_ci95": [
+        0.002840991442558429,
+        0.0029577104252705693
+      ],
+      "diff_rate_full": 0.13097839208480394,
+      "diff_rate_full_ci95": [
+        0.11760913876608717,
+        0.14710254508508716
+      ],
+      "diff_rate_exec": 0.11434330416219098,
+      "diff_rate_exec_ci95": [
+        0.11285589966113115,
+        0.11585980328985403
+      ],
+      "mse_by_dims": {
+        "xyz": 0.006200460956859047,
+        "rot": 0.0002052353695400405,
+        "grip": 0.012163884706773768
+      },
+      "latency_ms": 172.88700098463428,
+      "hit_rate": 0.9733333333333334,
+      "hit_ci95": [
+        0.9483333333333334,
+        0.9930555555555556
+      ],
+      "relative_to_direct": 0.6671572248320458,
+      "relative_to_direct_ci95": [
+        0.6538917437717238,
+        0.6773403927355742
+      ]
+    },
+    {
+      "editor": "inv:flowdagger",
+      "method": "FlowDAgger (reverse Euler + per-step FP)",
+      "subset": "none (A_base)",
+      "n": 50,
+      "mse_full": 0.00048729853397170094,
+      "mse_full_ci95": [
+        2.3232608057189185e-05,
+        0.0014640281579808288
+      ],
+      "mse_exec": 2.5066915465821727e-05,
+      "mse_exec_ci95": [
+        2.3123932031764283e-05,
+        2.7000163422263995e-05
+      ],
+      "diff_rate_full": 0.019263036675341662,
+      "diff_rate_full_ci95": [
+        0.011489775946426362,
+        0.03429503980710285
+      ],
+      "diff_rate_exec": 0.011606704456977597,
+      "diff_rate_exec_ci95": [
+        0.011136945100651831,
+        0.012094678304866829
+      ],
+      "mse_by_dims": {
+        "xyz": 1.0593318873034416e-05,
+        "rot": 1.2221314743372912e-05,
+        "grip": 0.0033426458369526842
+      },
+      "latency_ms": 381.2994586230567,
+      "hit_rate": null,
+      "hit_ci95": null,
+      "relative_to_direct": null,
+      "relative_to_direct_ci95": null
+    },
+    {
+      "editor": "inv:flowdagger",
+      "method": "FlowDAgger (reverse Euler + per-step FP)",
+      "subset": "edited (A_ref)",
+      "n": 600,
+      "mse_full": 0.0003206617286665196,
+      "mse_full_ci95": [
+        2.3186241944594213e-05,
+        0.0008901349880092622
+      ],
+      "mse_exec": 2.5036253360627836e-05,
+      "mse_exec_ci95": [
+        2.354232114760893e-05,
+        2.6524792994609406e-05
+      ],
+      "diff_rate_full": 0.01635507297381766,
+      "diff_rate_full_ci95": [
+        0.010798640901998668,
+        0.02614258437381244
+      ],
+      "diff_rate_exec": 0.011009868952883667,
+      "diff_rate_exec_ci95": [
+        0.010674831440309914,
+        0.011355904434081293
+      ],
+      "mse_by_dims": {
+        "xyz": 1.5150003179558771e-05,
+        "rot": 1.3762086619617716e-05,
+        "grip": 0.002157895831268108
+      },
+      "latency_ms": 381.2994586230567,
+      "hit_rate": 0.975,
+      "hit_ci95": [
+        0.9533333333333334,
+        0.9933333333333333
+      ],
+      "relative_to_direct": 0.9993131908456856,
+      "relative_to_direct_ci95": [
+        0.9989318369020408,
+        0.9998507470692667
+      ]
+    },
+    {
+      "editor": "inv:unisteer",
+      "method": "UniSteer (per-step fixed point)",
+      "subset": "none (A_base)",
+      "n": 50,
+      "mse_full": 1.728992738766449e-05,
+      "mse_full_ci95": [
+        1.425082892086066e-05,
+        2.1403390631051274e-05
+      ],
+      "mse_exec": 2.0679110857078823e-05,
+      "mse_exec_ci95": [
+        1.7837548420966096e-05,
+        2.380270710115552e-05
+      ],
+      "diff_rate_full": 0.009607574329634098,
+      "diff_rate_full_ci95": [
+        0.008967114817491842,
+        0.010424982740455235
+      ],
+      "diff_rate_exec": 0.010353214868602401,
+      "diff_rate_exec_ci95": [
+        0.009727642683467715,
+        0.011032118455913289
+      ],
+      "mse_by_dims": {
+        "xyz": 6.195899278330974e-06,
+        "rot": 7.80955985206147e-06,
+        "grip": 7.90131143224741e-05
+      },
+      "latency_ms": 796.7497895999876,
+      "hit_rate": null,
+      "hit_ci95": null,
+      "relative_to_direct": null,
+      "relative_to_direct_ci95": null
+    },
+    {
+      "editor": "inv:unisteer",
+      "method": "UniSteer (per-step fixed point)",
+      "subset": "edited (A_ref)",
+      "n": 600,
+      "mse_full": 8.973061594683402e-05,
+      "mse_full_ci95": [
+        1.4927493190428448e-05,
+        0.00022038202902457626
+      ],
+      "mse_exec": 2.0681271113936992e-05,
+      "mse_exec_ci95": [
+        1.883432960788726e-05,
+        2.2774154051088298e-05
+      ],
+      "diff_rate_full": 0.010491759004189092,
+      "diff_rate_full_ci95": [
+        0.008535082145487002,
+        0.013286390558278337
+      ],
+      "diff_rate_exec": 0.00963055245292709,
+      "diff_rate_exec_ci95": [
+        0.009239008408076408,
+        0.010071087031954508
+      ],
+      "mse_by_dims": {
+        "xyz": 8.116073847336557e-06,
+        "rot": 9.676138641723002e-06,
+        "grip": 0.0005747376741606594
+      },
+      "latency_ms": 796.7497895999875,
+      "hit_rate": 0.975,
+      "hit_ci95": [
+        0.9533333333333334,
+        0.9933333333333333
+      ],
+      "relative_to_direct": 1.0000963276995922,
+      "relative_to_direct_ci95": [
+        0.9998111788347003,
+        1.0004866027894894
+      ]
+    }
+  ],
+  "definitions": {
+    "mse": "mean over chunk steps and the 7 env action dims of (A_rec - A_ref)^2",
+    "diff_rate": "||A_rec - A_ref||_F / ||A_ref||_F over the chunk (7 env dims)",
+    "exec": "first exec_steps actions only (what is executed per branch)",
+    "relative_to_direct": "hand displacement along the asked direction / same for executing A_ref directly, paired per state",
+    "ci95": "2000 whole-episode bootstrap resamples"
+  }
+}

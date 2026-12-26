@@ -1,0 +1,75 @@
+{
+  "model": "pi0_libero",
+  "H": 50,
+  "args": {
+    "checkpoint": ".local/models/pi0-libero",
+    "sim_python": "~/miniforge3/envs/libero/bin/python",
+    "out": "runs/language/grasp_words/phase1/pi0",
+    "tasks": "libero_90:46,libero_90:58,libero_object:0,libero_object:4",
+    "open_seeds": "100-104",
+    "closed_seeds": "100-104",
+    "prompts": "base,top_1,top_2,top_3,side_1,side_2,side_3,ctl_blue,ctl_careful",
+    "closed_prompts": "base,top_1,side_1,side_2,side_3,ctl_blue",
+    "k": 8,
+    "exec_steps": 8,
+    "open_every": 8,
+    "max_t": 200,
+    "num_steps": 10,
+    "gifs": 1,
+    "skip_open": false,
+    "skip_closed": false,
+    "task_list": [
+      [
+        "libero_90",
+        46
+      ],
+      [
+        "libero_90",
+        58
+      ],
+      [
+        "libero_object",
+        0
+      ],
+      [
+        "libero_object",
+        4
+      ]
+    ],
+    "open_seed_list": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "closed_seed_list": [
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "prompt_keys": [
+      "base",
+      "top_1",
+      "top_2",
+      "top_3",
+      "side_1",
+      "side_2",
+      "side_3",
+      "ctl_blue",
+      "ctl_careful"
+    ],
+    "closed_keys": [
+      "base",
+      "top_1",
+      "side_1",
+      "side_2",
+      "side_3",
+      "ctl_blue"
+    ],
+    "suite": "libero_90",
+    "task_id": 46
+  }
+}

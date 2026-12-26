@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "arm": "noise_select",
+    "task": 46,
+    "radius": 2.0,
+    "lam": 0.5,
+    "args": {
+      "checkpoint": ".local/models/pi0-libero",
+      "sim_python": "~/miniforge3/envs/libero/bin/python",
+      "out": "runs/planner_steering/vlm_planner/stress_noise_select",
+      "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+      "suite": "libero_90",
+      "task_ids": "46",
+      "episodes": 8,
+      "seed": 100,
+      "max_t": 300,
+      "planner": "none",
+      "llm_model": "gpt-6-astra",
+      "llm_effort": "medium",
+      "script": "",
+      "steer": "noise",
+      "no_objects": false,
+      "max_seg_steps": 25,
+      "max_units": 0.6,
+      "refine": 5,
+      "no_zero_leak": false,
+      "solve": "rows",
+      "grip_latch": true,
+      "adapt": true,
+      "baseline_steps": 10,
+      "max_llm_calls": 80,
+      "history": 6,
+      "batch": 1,
+      "num_steps": 10,
+      "gif_stride": 2,
+      "task_list": [
+        46
+      ],
+      "task_id": 46,
+      "arm": "noise_select",
+      "errors": "0,2,4",
+      "radius": 2.0,
+      "lam": 0.5,
+      "k_samples": 3,
+      "max_attempts": 3
+    }
+  },
+  "rows": [
+    {
+      "err_cm": 0.0,
+      "n": 8,
+      "success": 8,
+      "steps": 135.5,
+      "attempts": 1.0,
+      "decisions": 7.0,
+      "first_grasp_err": 1.48133422704503,
+      "container_moved": 3.055333763768431e-13,
+      "soft_s": 0.5287130202958377
+    },
+    {
+      "err_cm": 2.0,
+      "n": 8,
+      "success": 2,
+      "steps": 282.25,
+      "attempts": 2.625,
+      "decisions": 14.375,
+      "first_grasp_err": 1.0056871530953344,
+      "container_moved": 3.055333763768431e-13,
+      "soft_s": 0.5843956043956045
+    },
+    {
+      "err_cm": 4.0,
+      "n": 8,
+      "success": 3,
+      "steps": 263.5,
+      "attempts": 2.625,
+      "decisions": 14.25,
+      "first_grasp_err": 4.0961186168179475,
+      "container_moved": 3.055333763768431e-13,
+      "soft_s": 0.5718532509157509
+    }
+  ]
+}

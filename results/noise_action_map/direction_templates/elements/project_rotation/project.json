@@ -1,0 +1,68 @@
+{
+  "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+  "method": "inv:flowdagger",
+  "directions": [
+    "+rx",
+    "-rx",
+    "+ry",
+    "-ry",
+    "+rz",
+    "-rz"
+  ],
+  "n": 600,
+  "target_dims": [
+    3,
+    4,
+    5
+  ],
+  "pca_flat": {
+    "explained": [
+      0.40444318690461556,
+      0.34105715136975157,
+      0.1627703955886846
+    ],
+    "loo_accuracy": 1.0,
+    "chance": 0.16666666666666666
+  },
+  "pca_mean": {
+    "explained": [
+      0.44451211591326095,
+      0.3758650896587312,
+      0.1763027599053381
+    ],
+    "loo_accuracy": 1.0,
+    "chance": 0.16666666666666666
+  },
+  "proj_pca_mean": {
+    "heldout_r2": [
+      0.9682228821261386,
+      0.9772082014337673,
+      0.9652253506105345
+    ],
+    "direction_accuracy": 1.0
+  },
+  "proj_axes": {
+    "heldout_r2": [
+      0.9681779413799054,
+      0.9772081294661583,
+      0.9665267104019202
+    ],
+    "direction_accuracy": 1.0
+  },
+  "proj_readout": {
+    "heldout_r2": [
+      0.9805834028145951,
+      0.9808939790444062,
+      0.9744090934109472
+    ],
+    "direction_accuracy": 1.0
+  },
+  "proj_readout_flat": {
+    "heldout_r2": [
+      0.9582733993504114,
+      0.9736814941131364,
+      0.9633579723356762
+    ],
+    "direction_accuracy": 1.0
+  }
+}

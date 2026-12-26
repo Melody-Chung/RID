@@ -1,0 +1,552 @@
+{
+  "tasks": [
+    46,
+    58
+  ],
+  "errors": [
+    0.0,
+    3.0
+  ],
+  "cells": {
+    "46|0|pi0": {
+      "n": 10,
+      "success": 2,
+      "steps": 370.4,
+      "steps_success": 252.0,
+      "first_hold": 188.0,
+      "held": 2,
+      "hold_err": 1.401560574148655,
+      "calls": 0.0,
+      "steered": 0.0,
+      "typ": 0.9935723567008972,
+      "container_moved": 1.5389719389771993e-06
+    },
+    "46|0|trunc": {
+      "n": 10,
+      "success": 7,
+      "steps": 259.2,
+      "steps_success": 192.0,
+      "first_hold": 128.0,
+      "held": 8,
+      "hold_err": 0.859419872511676,
+      "calls": 2.9,
+      "steered": 0.651785362797237,
+      "typ": 1.0345977848768235,
+      "container_moved": 0.02087664593601094
+    },
+    "46|0|resid_matched": {
+      "n": 10,
+      "success": 7,
+      "steps": 235.2,
+      "steps_success": 144.0,
+      "first_hold": 116.0,
+      "held": 8,
+      "hold_err": 1.1145326432761982,
+      "calls": 2.9,
+      "steered": 0.6671186868686868,
+      "typ": 0.9855178331245076,
+      "container_moved": 3.055333763768431e-13
+    },
+    "46|0|resid_full": {
+      "n": 10,
+      "success": 0,
+      "steps": 400.0,
+      "steps_success": null,
+      "first_hold": 40.0,
+      "held": 10,
+      "hold_err": 0.7108560904390915,
+      "calls": 4.6,
+      "steered": 0.532,
+      "typ": 0.9935723567008972,
+      "container_moved": 42.62103845220261
+    },
+    "46|0|best4": {
+      "n": 10,
+      "success": 4,
+      "steps": 352.0,
+      "steps_success": 320.0,
+      "first_hold": 260.0,
+      "held": 4,
+      "hold_err": 1.3712664456091588,
+      "calls": 1.9,
+      "steered": 0.8647050454259757,
+      "typ": 0.9982620542132576,
+      "container_moved": 3.055441831069669e-13
+    },
+    "46|3|pi0": {
+      "n": 10,
+      "success": 2,
+      "steps": 370.4,
+      "steps_success": 252.0,
+      "first_hold": 188.0,
+      "held": 2,
+      "hold_err": 1.401560574148655,
+      "calls": 0.0,
+      "steered": 0.0,
+      "typ": 0.9935723567008972,
+      "container_moved": 1.5389719389771993e-06
+    },
+    "46|3|trunc": {
+      "n": 10,
+      "success": 8,
+      "steps": 246.4,
+      "steps_success": 192.0,
+      "first_hold": 60.0,
+      "held": 8,
+      "hold_err": 1.3069014949771445,
+      "calls": 2.1,
+      "steered": 0.7610717584316233,
+      "typ": 1.033638519120939,
+      "container_moved": 0.03912249196390405
+    },
+    "46|3|resid_matched": {
+      "n": 10,
+      "success": 7,
+      "steps": 232.0,
+      "steps_success": 160.0,
+      "first_hold": 104.0,
+      "held": 10,
+      "hold_err": 1.2687648771976858,
+      "calls": 3.0,
+      "steered": 0.7550333701386333,
+      "typ": 0.9848890489339829,
+      "container_moved": 3.0587778157350026e-13
+    },
+    "46|3|resid_full": {
+      "n": 10,
+      "success": 0,
+      "steps": 400.0,
+      "steps_success": null,
+      "first_hold": 80.0,
+      "held": 9,
+      "hold_err": 1.4108527228576668,
+      "calls": 4.7,
+      "steered": 0.44400000000000006,
+      "typ": 0.9935723567008972,
+      "container_moved": 38.194619363930386
+    },
+    "46|3|best4": {
+      "n": 10,
+      "success": 2,
+      "steps": 370.4,
+      "steps_success": 252.0,
+      "first_hold": 216.0,
+      "held": 4,
+      "hold_err": 1.1670715987094973,
+      "calls": 1.8,
+      "steered": 0.9266063829787233,
+      "typ": 1.000986452977708,
+      "container_moved": 3.055346528304634e-13
+    },
+    "58|0|pi0": {
+      "n": 10,
+      "success": 0,
+      "steps": 400.0,
+      "steps_success": null,
+      "first_hold": null,
+      "held": 0,
+      "hold_err": null,
+      "calls": 0.0,
+      "steered": 0.0,
+      "typ": 0.9935723567008972,
+      "container_moved": 0.0007582748491790659
+    },
+    "58|0|trunc": {
+      "n": 10,
+      "success": 2,
+      "steps": 380.8,
+      "steps_success": 304.0,
+      "first_hold": 232.0,
+      "held": 2,
+      "hold_err": 5.385535463711953,
+      "calls": 1.3,
+      "steered": 0.9873277893277894,
+      "typ": 1.0466141145615966,
+      "container_moved": 0.005835341753675404
+    },
+    "58|0|resid_matched": {
+      "n": 10,
+      "success": 4,
+      "steps": 341.6,
+      "steps_success": 228.0,
+      "first_hold": 160.0,
+      "held": 4,
+      "hold_err": 4.051552991627842,
+      "calls": 1.4,
+      "steered": 0.9863295019157089,
+      "typ": 0.9932450809743669,
+      "container_moved": 0.015624358227711839
+    },
+    "58|0|resid_full": {
+      "n": 10,
+      "success": 6,
+      "steps": 279.2,
+      "steps_success": 168.0,
+      "first_hold": 116.0,
+      "held": 6,
+      "hold_err": 4.632698397374314,
+      "calls": 1.6,
+      "steered": 0.6042992589964309,
+      "typ": 0.985460651361424,
+      "container_moved": 2.0605767400101548e-13
+    },
+    "58|0|best4": {
+      "n": 10,
+      "success": 0,
+      "steps": 400.0,
+      "steps_success": null,
+      "first_hold": null,
+      "held": 0,
+      "hold_err": null,
+      "calls": 1.0,
+      "steered": 1.0,
+      "typ": 0.9991472589969634,
+      "container_moved": 0.0016739214267787116
+    },
+    "58|3|pi0": {
+      "n": 10,
+      "success": 0,
+      "steps": 400.0,
+      "steps_success": null,
+      "first_hold": null,
+      "held": 0,
+      "hold_err": null,
+      "calls": 0.0,
+      "steered": 0.0,
+      "typ": 0.9935723567008972,
+      "container_moved": 0.0007582748491790659
+    },
+    "58|3|trunc": {
+      "n": 10,
+      "success": 2,
+      "steps": 372.0,
+      "steps_success": 260.0,
+      "first_hold": null,
+      "held": 0,
+      "hold_err": null,
+      "calls": 1.0,
+      "steered": 0.9650588235294117,
+      "typ": 1.0471081060872358,
+      "container_moved": 0.036106450315409495
+    },
+    "58|3|resid_matched": {
+      "n": 10,
+      "success": 4,
+      "steps": 346.4,
+      "steps_success": 244.0,
+      "first_hold": 152.0,
+      "held": 3,
+      "hold_err": 4.5433715188060475,
+      "calls": 1.5,
+      "steered": 0.9719393939393939,
+      "typ": 0.9931074956330386,
+      "container_moved": 0.23041444717742954
+    },
+    "58|3|resid_full": {
+      "n": 10,
+      "success": 5,
+      "steps": 298.4,
+      "steps_success": 184.0,
+      "first_hold": 128.0,
+      "held": 5,
+      "hold_err": 4.684329583434803,
+      "calls": 1.5,
+      "steered": 0.5847435026896597,
+      "typ": 0.9881501144170761,
+      "container_moved": 2.0605769830206136e-13
+    },
+    "58|3|best4": {
+      "n": 10,
+      "success": 0,
+      "steps": 400.0,
+      "steps_success": null,
+      "first_hold": null,
+      "held": 0,
+      "hold_err": null,
+      "calls": 1.0,
+      "steered": 1.0,
+      "typ": 0.9954725551605225,
+      "container_moved": 0.00037393379846000765
+    },
+    "all|0|pi0": {
+      "n": 20,
+      "success": 2,
+      "steps": 385.2,
+      "steps_success": 252.0,
+      "first_hold": 188.0,
+      "held": 2,
+      "hold_err": 1.401560574148655,
+      "calls": 0.0,
+      "steered": 0.0,
+      "typ": 0.9935723567008972,
+      "container_moved": 4.7659100273441764e-05
+    },
+    "all|0|trunc": {
+      "n": 20,
+      "success": 9,
+      "steps": 320.0,
+      "steps_success": 200.0,
+      "first_hold": 168.0,
+      "held": 10,
+      "hold_err": 1.144932846678755,
+      "calls": 2.1,
+      "steered": 0.8195565760625133,
+      "typ": 1.040284410715103,
+      "container_moved": 0.012517391816790104
+    },
+    "all|0|resid_matched": {
+      "n": 20,
+      "success": 11,
+      "steps": 288.4,
+      "steps_success": 192.0,
+      "first_hold": 148.0,
+      "held": 12,
+      "hold_err": 1.195086873936106,
+      "calls": 2.15,
+      "steered": 0.8267240943921979,
+      "typ": 0.9881501144170761,
+      "container_moved": 3.058822649951939e-13
+    },
+    "all|0|resid_full": {
+      "n": 20,
+      "success": 6,
+      "steps": 339.6,
+      "steps_success": 168.0,
+      "first_hold": 48.0,
+      "held": 16,
+      "hold_err": 1.2231192948852505,
+      "calls": 3.1,
+      "steered": 0.5681496294982156,
+      "typ": 0.9881501144170761,
+      "container_moved": 14.737682870501342
+    },
+    "all|0|best4": {
+      "n": 20,
+      "success": 4,
+      "steps": 376.0,
+      "steps_success": 320.0,
+      "first_hold": 260.0,
+      "held": 4,
+      "hold_err": 1.3712664456091588,
+      "calls": 1.45,
+      "steered": 0.9323525227129877,
+      "typ": 0.9982620542132576,
+      "container_moved": 1.0913417920039502e-05
+    },
+    "all|3|pi0": {
+      "n": 20,
+      "success": 2,
+      "steps": 385.2,
+      "steps_success": 252.0,
+      "first_hold": 188.0,
+      "held": 2,
+      "hold_err": 1.401560574148655,
+      "calls": 0.0,
+      "steered": 0.0,
+      "typ": 0.9935723567008972,
+      "container_moved": 4.7659100273441764e-05
+    },
+    "all|3|trunc": {
+      "n": 20,
+      "success": 10,
+      "steps": 309.2,
+      "steps_success": 240.0,
+      "first_hold": 60.0,
+      "held": 8,
+      "hold_err": 1.3069014949771445,
+      "calls": 1.55,
+      "steered": 0.8630652909805174,
+      "typ": 1.0380918121337892,
+      "container_moved": 0.03912249196390405
+    },
+    "all|3|resid_matched": {
+      "n": 20,
+      "success": 11,
+      "steps": 289.2,
+      "steps_success": 160.0,
+      "first_hold": 120.0,
+      "held": 13,
+      "hold_err": 1.5887138101231615,
+      "calls": 2.25,
+      "steered": 0.8634863820390137,
+      "typ": 0.9878271156549454,
+      "container_moved": 0.0316435220028055
+    },
+    "all|3|resid_full": {
+      "n": 20,
+      "success": 5,
+      "steps": 349.2,
+      "steps_success": 184.0,
+      "first_hold": 100.0,
+      "held": 14,
+      "hold_err": 2.3897615760427167,
+      "calls": 3.1,
+      "steered": 0.5143717513448298,
+      "typ": 0.9894797706604004,
+      "container_moved": 0.3622162829553917
+    },
+    "all|3|best4": {
+      "n": 20,
+      "success": 2,
+      "steps": 385.2,
+      "steps_success": 252.0,
+      "first_hold": 216.0,
+      "held": 4,
+      "hold_err": 1.1670715987094973,
+      "calls": 1.4,
+      "steered": 0.9633031914893617,
+      "typ": 0.9999390247273953,
+      "container_moved": 1.3413673715735496e-05
+    }
+  },
+  "rule": {
+    "0": {
+      "trunc": 9,
+      "resid_matched": 11,
+      "resid_full": 6,
+      "pi0": 2,
+      "best4": 4,
+      "first_hold_trunc": 168.0,
+      "first_hold_resid_matched": 148.0,
+      "pairs": 7,
+      "paired_trunc": 128.0,
+      "paired_matched": 128.0,
+      "trunc_earlier": 2,
+      "trunc_later": 5
+    },
+    "3": {
+      "trunc": 10,
+      "resid_matched": 11,
+      "resid_full": 5,
+      "pi0": 2,
+      "best4": 2,
+      "first_hold_trunc": 60.0,
+      "first_hold_resid_matched": 120.0,
+      "pairs": 8,
+      "paired_trunc": 60.0,
+      "paired_matched": 104.0,
+      "trunc_earlier": 4,
+      "trunc_later": 3
+    }
+  },
+  "verdict": "residual suffices",
+  "calib": {
+    "c_main": 4.0,
+    "matched_progress_cm_per_8_steps": 1.3020945010468323,
+    "table": {
+      "all": {
+        "n": 517,
+        "plain": {
+          "progress_gain_cm": 0.0,
+          "on_pi0": 0.9422147001934236,
+          "typ": 0.9974689483642578
+        },
+        "c2": {
+          "progress_gain_cm": 0.6751535015378423,
+          "on_pi0": 0.8172147001934236,
+          "typ": 1.0108317136764526
+        },
+        "c3": {
+          "progress_gain_cm": 0.9652023252936877,
+          "on_pi0": 0.6636847195357833,
+          "typ": 1.0255708694458008
+        },
+        "c4": {
+          "progress_gain_cm": 1.2671421979133992,
+          "on_pi0": 0.4653046421663443,
+          "typ": 1.0462675094604492
+        },
+        "c5": {
+          "progress_gain_cm": 1.561240692302865,
+          "on_pi0": 0.3108075435203095,
+          "typ": 1.0710893869400024
+        }
+      },
+      "free": {
+        "n": 380,
+        "plain": {
+          "progress_gain_cm": 0.0,
+          "on_pi0": 0.9422697368421052,
+          "typ": 0.9983036518096924
+        },
+        "c2": {
+          "progress_gain_cm": 0.7062144193735589,
+          "on_pi0": 0.8110197368421053,
+          "typ": 1.010184109210968
+        },
+        "c3": {
+          "progress_gain_cm": 0.9759823981837938,
+          "on_pi0": 0.6524671052631579,
+          "typ": 1.025984764099121
+        },
+        "c4": {
+          "progress_gain_cm": 1.3020945010468323,
+          "on_pi0": 0.4521381578947368,
+          "typ": 1.0474873781204224
+        },
+        "c5": {
+          "progress_gain_cm": 1.6243955848539247,
+          "on_pi0": 0.2967105263157895,
+          "typ": 1.0703725814819336
+        }
+      },
+      "decision": {
+        "n": 38,
+        "plain": {
+          "progress_gain_cm": 0.0,
+          "on_pi0": 0.9424342105263158,
+          "typ": 0.9936269819736481
+        },
+        "c2": {
+          "progress_gain_cm": 1.0778852439778102,
+          "on_pi0": 0.899671052631579,
+          "typ": 1.0152856707572937
+        },
+        "c3": {
+          "progress_gain_cm": 1.3077941274516989,
+          "on_pi0": 0.8717105263157895,
+          "typ": 1.0245402455329895
+        },
+        "c4": {
+          "progress_gain_cm": 1.9071696811697438,
+          "on_pi0": 0.7697368421052632,
+          "typ": 1.0406318306922913
+        },
+        "c5": {
+          "progress_gain_cm": 2.3163485049680137,
+          "on_pi0": 0.6644736842105263,
+          "typ": 1.0757407546043396
+        }
+      },
+      "holding": {
+        "n": 105,
+        "plain": {
+          "progress_gain_cm": 0.0,
+          "on_pi0": 0.9416666666666667,
+          "typ": 0.995606929063797
+        },
+        "c2": {
+          "progress_gain_cm": 0.5268121959842524,
+          "on_pi0": 0.8154761904761905,
+          "typ": 1.0117566585540771
+        },
+        "c3": {
+          "progress_gain_cm": 0.7783323986352819,
+          "on_pi0": 0.6446428571428572,
+          "typ": 1.0248172283172607
+        },
+        "c4": {
+          "progress_gain_cm": 1.023815429472121,
+          "on_pi0": 0.42797619047619045,
+          "typ": 1.0456847548484802
+        },
+        "c5": {
+          "progress_gain_cm": 1.3383780076127412,
+          "on_pi0": 0.2619047619047619,
+          "typ": 1.0729151368141174
+        }
+      }
+    },
+    "n_states": 517
+  }
+}

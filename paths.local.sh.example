@@ -1,0 +1,12 @@
+# Per-machine dependency paths. Copy to paths.local.sh (gitignored) and keep
+# only the lines you need. Use the ":=" form so environment variables still win.
+
+# Put every dependency somewhere else, keeping the standard sub-layout:
+# : "${DEPS_DIR:=$HOME/vla-deps}"
+
+# Or point at individual existing installs:
+# : "${OPENPI_ROOT:=$HOME/src/openpi}"
+# : "${LIBERO_ROOT:=$HOME/src/LIBERO-PRO}"
+# : "${PI0_CHECKPOINT:=$HOME/.cache/openpi/openpi-assets/checkpoints/pi0_libero}"
+# : "${LIBERO_CONDA_ENV:=recova-libero}"
+# : "${SIM_PYTHON:=$HOME/miniconda3/envs/libero/bin/python}"

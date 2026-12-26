@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "arm": "direct",
+    "task": 28,
+    "radius": 2.0,
+    "lam": 0.5,
+    "args": {
+      "checkpoint": ".local/models/pi0-libero",
+      "sim_python": "~/miniforge3/envs/libero/bin/python",
+      "out": "runs/planner_steering/vlm_planner/contact_check/task28",
+      "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+      "suite": "libero_90",
+      "task_ids": "28",
+      "episodes": 2,
+      "seed": 100,
+      "max_t": 300,
+      "planner": "none",
+      "llm_model": "gpt-6-astra",
+      "llm_effort": "medium",
+      "script": "",
+      "steer": "direct",
+      "no_objects": false,
+      "max_seg_steps": 25,
+      "max_units": 0.6,
+      "refine": 5,
+      "no_zero_leak": false,
+      "solve": "rows",
+      "grip_latch": true,
+      "adapt": true,
+      "baseline_steps": 10,
+      "max_llm_calls": 80,
+      "history": 6,
+      "batch": 1,
+      "num_steps": 10,
+      "gif_stride": 2,
+      "task_list": [
+        28
+      ],
+      "task_id": 28,
+      "arm": "direct",
+      "errors": "0",
+      "radius": 2.0,
+      "lam": 0.5,
+      "k_samples": 3,
+      "max_attempts": 3
+    }
+  },
+  "rows": [
+    {
+      "err_cm": 0.0,
+      "n": 2,
+      "success": 1,
+      "steps": 194.0,
+      "attempts": 2.0,
+      "decisions": 8.0,
+      "calls": NaN,
+      "first_grasp_err": 0.9693300380278076,
+      "container_moved": 0.0,
+      "soft_s": NaN
+    }
+  ]
+}

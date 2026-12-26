@@ -1,0 +1,17 @@
+{
+  "suite": "libero_90",
+  "task_id": 46,
+  "language": "pick up the alphabet soup and put it in the basket",
+  "target": "alphabet_soup_1",
+  "prompts": {
+    "base": "pick up the alphabet soup and put it in the basket",
+    "top_1": "pick up the alphabet soup from the top and put it in the basket",
+    "top_2": "pick up the alphabet soup from above and put it in the basket",
+    "top_3": "pick up the alphabet soup with a top-down grasp and put it in the basket",
+    "side_1": "pick up the alphabet soup from the side and put it in the basket",
+    "side_2": "pick up the alphabet soup from its side and put it in the basket",
+    "side_3": "pick up the alphabet soup with a side grasp and put it in the basket",
+    "ctl_blue": "pick up the alphabet soup from the blue and put it in the basket",
+    "ctl_careful": "pick up the alphabet soup carefully and put it in the basket"
+  }
+}

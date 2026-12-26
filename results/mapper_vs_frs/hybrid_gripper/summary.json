@@ -1,0 +1,238 @@
+{
+ "arms": {
+  "centre_only": {
+   "k": 107,
+   "n": 150,
+   "rate": 0.7133333333333334,
+   "ci": [
+    0.6363493407951355,
+    0.7796629731693578
+   ],
+   "ends": {
+    "lifted": 107,
+    "closed \u2264 5 cm, nothing lifted": 33,
+    "closed > 5 cm": 9,
+    "never closed": 1,
+    "other object lifted": 0
+   }
+  },
+  "centre_gnoise": {
+   "k": 104,
+   "n": 150,
+   "rate": 0.6933333333333334,
+   "ci": [
+    0.61548006161501,
+    0.761531097915312
+   ],
+   "ends": {
+    "lifted": 104,
+    "closed \u2264 5 cm, nothing lifted": 34,
+    "closed > 5 cm": 11,
+    "never closed": 1,
+    "other object lifted": 0
+   }
+  },
+  "centre_gres": {
+   "k": 91,
+   "n": 150,
+   "rate": 0.6066666666666667,
+   "ci": [
+    0.5267647239233271,
+    0.6812414330589196
+   ],
+   "ends": {
+    "lifted": 91,
+    "closed \u2264 5 cm, nothing lifted": 57,
+    "closed > 5 cm": 0,
+    "never closed": 2,
+    "other object lifted": 0
+   }
+  },
+  "shift_dsrl": {
+   "k": 111,
+   "n": 150,
+   "rate": 0.74,
+   "ci": [
+    0.6644342013432283,
+    0.8035796518668268
+   ],
+   "ends": {
+    "lifted": 111,
+    "closed \u2264 5 cm, nothing lifted": 32,
+    "closed > 5 cm": 2,
+    "never closed": 5,
+    "other object lifted": 0
+   }
+  },
+  "res_xy": {
+   "k": 122,
+   "n": 150,
+   "rate": 0.8133333333333334,
+   "ci": [
+    0.7434413916324496,
+    0.8675766945029
+   ],
+   "ends": {
+    "lifted": 122,
+    "closed \u2264 5 cm, nothing lifted": 18,
+    "closed > 5 cm": 2,
+    "never closed": 8,
+    "other object lifted": 0
+   }
+  },
+  "res_gres": {
+   "k": 47,
+   "n": 150,
+   "rate": 0.31333333333333335,
+   "ci": [
+    0.24454798684647927,
+    0.3914412384345891
+   ],
+   "ends": {
+    "lifted": 47,
+    "closed \u2264 5 cm, nothing lifted": 102,
+    "closed > 5 cm": 0,
+    "never closed": 0,
+    "other object lifted": 1
+   }
+  },
+  "residual_rl": {
+   "k": 93,
+   "n": 150,
+   "rate": 0.62,
+   "ci": [
+    0.5402429290748867,
+    0.6937639975301408
+   ],
+   "ends": {
+    "lifted": 93,
+    "closed \u2264 5 cm, nothing lifted": 51,
+    "closed > 5 cm": 3,
+    "never closed": 3,
+    "other object lifted": 0
+   }
+  },
+  "res_gnoise": {
+   "k": 122,
+   "n": 150,
+   "rate": 0.8133333333333334,
+   "ci": [
+    0.7434413916324496,
+    0.8675766945029
+   ],
+   "ends": {
+    "lifted": 122,
+    "closed \u2264 5 cm, nothing lifted": 20,
+    "closed > 5 cm": 5,
+    "never closed": 2,
+    "other object lifted": 1
+   }
+  },
+  "res_gnoise_close": {
+   "k": 121,
+   "n": 150,
+   "rate": 0.8066666666666666,
+   "ci": [
+    0.7361357242542107,
+    0.8618819770697485
+   ],
+   "ends": {
+    "lifted": 121,
+    "closed \u2264 5 cm, nothing lifted": 21,
+    "closed > 5 cm": 4,
+    "never closed": 4,
+    "other object lifted": 0
+   }
+  }
+ },
+ "paired": {
+  "centre_only": {
+   "n": 150,
+   "diff": 0.1,
+   "ci": [
+    0.02666666666666667,
+    0.17333333333333334
+   ],
+   "only_a": 23,
+   "only_b": 8,
+   "p": 0.010673840530216694
+  },
+  "centre_gnoise": {
+   "n": 150,
+   "diff": 0.12,
+   "ci": [
+    0.05333333333333334,
+    0.19333333333333333
+   ],
+   "only_a": 24,
+   "only_b": 6,
+   "p": 0.0014309063553810122
+  },
+  "centre_gres": {
+   "n": 150,
+   "diff": 0.20666666666666667,
+   "ci": [
+    0.12666666666666668,
+    0.29333333333333333
+   ],
+   "only_a": 39,
+   "only_b": 8,
+   "p": 5.539621596994947e-06
+  },
+  "shift_dsrl": {
+   "n": 150,
+   "diff": 0.07333333333333333,
+   "ci": [
+    -0.006666666666666667,
+    0.15333333333333332
+   ],
+   "only_a": 25,
+   "only_b": 14,
+   "p": 0.10812902140605732
+  },
+  "res_xy": {
+   "n": 150,
+   "diff": 0.0,
+   "ci": [
+    -0.06666666666666667,
+    0.06666666666666667
+   ],
+   "only_a": 13,
+   "only_b": 13,
+   "p": 1.0
+  },
+  "res_gres": {
+   "n": 150,
+   "diff": 0.5,
+   "ci": [
+    0.42,
+    0.58
+   ],
+   "only_a": 76,
+   "only_b": 1,
+   "p": 1.0323214044661785e-21
+  },
+  "residual_rl": {
+   "n": 150,
+   "diff": 0.19333333333333333,
+   "ci": [
+    0.12,
+    0.2733333333333333
+   ],
+   "only_a": 35,
+   "only_b": 6,
+   "p": 4.873598300036974e-06
+  },
+  "res_gnoise_close": {
+   "n": 150,
+   "diff": 0.006666666666666667,
+   "ci": [
+    -0.06,
+    0.06666666666666667
+   ],
+   "only_a": 12,
+   "only_b": 11,
+   "p": 1.0
+  }
+ }
+}

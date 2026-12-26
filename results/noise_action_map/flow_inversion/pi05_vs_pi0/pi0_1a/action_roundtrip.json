@@ -1,0 +1,96 @@
+{
+  "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+  "task": "open_the_middle_drawer_of_the_cabinet",
+  "exec_steps": 10,
+  "H": 50,
+  "states": 50,
+  "episodes": 13,
+  "direct_hit_rate": 1.0,
+  "rows": [
+    {
+      "editor": "inv:flowdagger",
+      "method": "FlowDAgger (reverse Euler + per-step FP)",
+      "subset": "none (A_base)",
+      "n": 50,
+      "mse_full": 2.4209032825795696e-05,
+      "mse_full_ci95": [
+        2.3275856843990644e-05,
+        2.522659913897555e-05
+      ],
+      "mse_exec": 2.874499468933634e-05,
+      "mse_exec_ci95": [
+        2.605658757721596e-05,
+        3.1405334391238144e-05
+      ],
+      "diff_rate_full": 0.011799660457497429,
+      "diff_rate_full_ci95": [
+        0.011541798012547217,
+        0.012063749746974124
+      ],
+      "diff_rate_exec": 0.012543775910576933,
+      "diff_rate_exec_ci95": [
+        0.011902419447138355,
+        0.013146486453787638
+      ],
+      "mse_by_dims": {
+        "xyz": 6.158140701756348e-06,
+        "rot": 1.2099900098953502e-05,
+        "grip": 0.00011468910737844026
+      },
+      "latency_ms": 368.73616694417535,
+      "hit_rate": null,
+      "hit_ci95": null,
+      "relative_to_direct": null,
+      "relative_to_direct_ci95": null
+    },
+    {
+      "editor": "inv:flowdagger",
+      "method": "FlowDAgger (reverse Euler + per-step FP)",
+      "subset": "edited (A_ref)",
+      "n": 1400,
+      "mse_full": 2.3476672729081575e-05,
+      "mse_full_ci95": [
+        2.1288030574434105e-05,
+        2.597047107383205e-05
+      ],
+      "mse_exec": 2.7188555284981124e-05,
+      "mse_exec_ci95": [
+        2.5865004305532395e-05,
+        2.836707268772279e-05
+      ],
+      "diff_rate_full": 0.010598298907354413,
+      "diff_rate_full_ci95": [
+        0.010379499893322658,
+        0.010802800179794335
+      ],
+      "diff_rate_exec": 0.011477176013435514,
+      "diff_rate_exec_ci95": [
+        0.011169283159833203,
+        0.011757392554415134
+      ],
+      "mse_by_dims": {
+        "xyz": 1.1020206909426193e-05,
+        "rot": 1.4338306347883461e-05,
+        "grip": 8.826116933164205e-05
+      },
+      "latency_ms": 368.73616694417535,
+      "hit_rate": 1.0,
+      "hit_ci95": [
+        1.0,
+        1.0
+      ],
+      "relative_to_direct": 0.9994458108539864,
+      "relative_to_direct_ci95": [
+        0.9992237006654061,
+        0.9996551477495431
+      ]
+    }
+  ],
+  "definitions": {
+    "mse": "mean over chunk steps and the 7 env action dims of (A_rec - A_ref)^2",
+    "diff_rate": "||A_rec - A_ref||_F / ||A_ref||_F over the chunk (7 env dims)",
+    "exec": "first exec_steps actions only (what is executed per branch)",
+    "relative_to_direct": "hand displacement along the asked direction / same for executing A_ref directly, paired per state",
+    "ci95": "2000 whole-episode bootstrap resamples"
+  }
+}

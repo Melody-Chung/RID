@@ -1,0 +1,348 @@
+{
+  "args": {
+    "checkpoint": ".local/models/pi0-libero",
+    "sim_python": "~/miniforge3/envs/libero/bin/python",
+    "out": "runs/language/prompt_steering/B_direct3",
+    "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+    "suite": "libero_90",
+    "task_ids": "58",
+    "episodes": 2,
+    "seed": 101,
+    "max_t": 400,
+    "planner": "codex",
+    "llm_model": "gpt-6-astra",
+    "llm_effort": "medium",
+    "script": "",
+    "steer": "direct",
+    "no_objects": false,
+    "max_seg_steps": 25,
+    "max_units": 0.6,
+    "refine": 5,
+    "no_zero_leak": false,
+    "solve": "rows",
+    "grip_latch": true,
+    "adapt": true,
+    "baseline_steps": 10,
+    "max_llm_calls": 60,
+    "history": 6,
+    "batch": 8,
+    "num_steps": 10,
+    "gif_stride": 2,
+    "task_list": [
+      58
+    ],
+    "task_id": 58,
+    "arm": "direct",
+    "sigma_exec": 0.3,
+    "method": "perstep_fp"
+  },
+  "results": [
+    {
+      "seed": 101,
+      "success": true,
+      "steps": 168,
+      "llm_calls": 14,
+      "commands": [
+        {
+          "t": 0,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.8,
+          "text": "-x,-y strong grip=open long until above ketchup_1",
+          "thought": ""
+        },
+        {
+          "t": 24,
+          "direction": [
+            "+y"
+          ],
+          "level": 0.4,
+          "text": "+y moderate grip=open long until above ketchup_1",
+          "thought": ""
+        },
+        {
+          "t": 48,
+          "direction": [
+            "-x"
+          ],
+          "level": 0.8,
+          "text": "-x strong grip=open long until above ketchup_1",
+          "thought": ""
+        },
+        {
+          "t": 56,
+          "direction": [
+            "down"
+          ],
+          "level": 0.2,
+          "text": "down slight grip=open short",
+          "thought": ""
+        },
+        {
+          "t": 64,
+          "direction": [
+            "down"
+          ],
+          "level": 0.2,
+          "text": "down slight grip=open short",
+          "thought": ""
+        },
+        {
+          "t": 72,
+          "direction": [
+            "up",
+            "-x"
+          ],
+          "level": 0.8,
+          "text": "up,-x strong grip=open long until above ketchup_1",
+          "thought": "Re-approach the moved ketchup from above."
+        },
+        {
+          "t": 80,
+          "direction": [
+            "down"
+          ],
+          "level": 0.4,
+          "text": "down moderate grip=open short",
+          "thought": "Lower the open gripper toward the ketchup."
+        },
+        {
+          "t": 88,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=close short",
+          "thought": ""
+        },
+        {
+          "t": 96,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=keep medium",
+          "thought": ""
+        },
+        {
+          "t": 112,
+          "direction": [
+            "+x",
+            "+y"
+          ],
+          "level": 0.4,
+          "text": "+x,+y moderate grip=keep long until above wooden_tray_1",
+          "thought": ""
+        },
+        {
+          "t": 136,
+          "direction": [
+            "+y",
+            "up"
+          ],
+          "level": 0.4,
+          "text": "+y,up moderate grip=keep long until above wooden_tray_1",
+          "thought": "Move the held ketchup above the tray while maintaining clearance."
+        },
+        {
+          "t": 144,
+          "direction": [
+            "down"
+          ],
+          "level": 0.4,
+          "text": "down moderate grip=keep short",
+          "thought": "Lower the held ketchup into the tray."
+        },
+        {
+          "t": 152,
+          "direction": [
+            "down"
+          ],
+          "level": 0.2,
+          "text": "down slight grip=keep short",
+          "thought": ""
+        },
+        {
+          "t": 160,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=open short",
+          "thought": "The ketchup is positioned over the tray; release it."
+        }
+      ],
+      "elapsed_s": 400.54232933401363
+    },
+    {
+      "seed": 102,
+      "success": true,
+      "steps": 240,
+      "llm_calls": 18,
+      "commands": [
+        {
+          "t": 0,
+          "direction": [
+            "-x",
+            "-y"
+          ],
+          "level": 0.8,
+          "text": "-x,-y strong grip=open long until above ketchup_1",
+          "thought": ""
+        },
+        {
+          "t": 24,
+          "direction": [
+            "-x",
+            "+y"
+          ],
+          "level": 0.4,
+          "text": "-x,+y moderate grip=open long until above ketchup_1",
+          "thought": ""
+        },
+        {
+          "t": 40,
+          "direction": [
+            "down"
+          ],
+          "level": 0.4,
+          "text": "down moderate grip=open short",
+          "thought": "Lower the open gripper toward the ketchup."
+        },
+        {
+          "t": 48,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=open short",
+          "thought": ""
+        },
+        {
+          "t": 56,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=open short",
+          "thought": ""
+        },
+        {
+          "t": 64,
+          "direction": [
+            "+x",
+            "+y"
+          ],
+          "level": 0.4,
+          "text": "+x,+y moderate grip=open long until above ketchup_1",
+          "thought": ""
+        },
+        {
+          "t": 88,
+          "direction": [
+            "-x",
+            "-y",
+            "up"
+          ],
+          "level": 0.8,
+          "text": "-x,-y,up strong grip=open long until above ketchup_1",
+          "thought": ""
+        },
+        {
+          "t": 112,
+          "direction": [
+            "+x",
+            "+y"
+          ],
+          "level": 0.4,
+          "text": "+x,+y moderate grip=open long until above ketchup_1",
+          "thought": ""
+        },
+        {
+          "t": 128,
+          "direction": [
+            "down"
+          ],
+          "level": 0.4,
+          "text": "down moderate grip=open short",
+          "thought": ""
+        },
+        {
+          "t": 136,
+          "direction": [
+            "-x"
+          ],
+          "level": 0.4,
+          "text": "-x moderate grip=open long until above ketchup_1",
+          "thought": "Align the open gripper above the ketchup."
+        },
+        {
+          "t": 144,
+          "direction": [
+            "down"
+          ],
+          "level": 0.2,
+          "text": "down slight grip=open short",
+          "thought": ""
+        },
+        {
+          "t": 152,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=close short",
+          "thought": ""
+        },
+        {
+          "t": 160,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=keep long",
+          "thought": ""
+        },
+        {
+          "t": 184,
+          "direction": [
+            "up"
+          ],
+          "level": 0.8,
+          "text": "up strong grip=keep short",
+          "thought": ""
+        },
+        {
+          "t": 192,
+          "direction": [
+            "+x",
+            "+y"
+          ],
+          "level": 0.4,
+          "text": "+x,+y moderate grip=keep long until above wooden_tray_1",
+          "thought": ""
+        },
+        {
+          "t": 216,
+          "direction": [
+            "down"
+          ],
+          "level": 0.2,
+          "text": "down slight grip=keep short",
+          "thought": "Lower the held ketchup toward the tray."
+        },
+        {
+          "t": 224,
+          "direction": [
+            "down"
+          ],
+          "level": 0.2,
+          "text": "down slight grip=keep short",
+          "thought": ""
+        },
+        {
+          "t": 232,
+          "direction": [],
+          "level": 0.0,
+          "text": "- stop grip=open short",
+          "thought": "Release the ketchup over the tray."
+        }
+      ],
+      "elapsed_s": 541.9383234200068
+    }
+  ]
+}

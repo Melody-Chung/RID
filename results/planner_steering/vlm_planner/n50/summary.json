@@ -1,0 +1,106 @@
+{
+  "all starts": {
+    "n": 50,
+    "arms": {
+      "pi0": {
+        "k": 11,
+        "n": 50,
+        "ci": [
+          0.12753786224302288,
+          0.35241815689459555
+        ],
+        "median_steps": 190,
+        "calls": 0
+      },
+      "noise": {
+        "k": 50,
+        "n": 50,
+        "ci": [
+          0.9286499658256813,
+          1
+        ],
+        "median_steps": 102,
+        "calls": 11.58
+      },
+      "residual": {
+        "k": 49,
+        "n": 50,
+        "ci": [
+          0.8950431352816304,
+          0.9964608319110235
+        ],
+        "median_steps": 102,
+        "calls": 12.4
+      }
+    },
+    "paired": {
+      "noise-pi0": {
+        "only_first": 39,
+        "only_second": 0,
+        "p": 3.637978807091713e-12
+      },
+      "residual-pi0": {
+        "only_first": 38,
+        "only_second": 0,
+        "p": 7.275957614183426e-12
+      },
+      "residual-noise": {
+        "only_first": 0,
+        "only_second": 1,
+        "p": 1.0
+      }
+    }
+  },
+  "new starts only (105-149)": {
+    "n": 45,
+    "arms": {
+      "pi0": {
+        "k": 9,
+        "n": 45,
+        "ci": [
+          0.10896004402509006,
+          0.3382325131392944
+        ],
+        "median_steps": 190,
+        "calls": 0
+      },
+      "noise": {
+        "k": 45,
+        "n": 45,
+        "ci": [
+          0.9213457380593594,
+          1
+        ],
+        "median_steps": 102,
+        "calls": 11.8
+      },
+      "residual": {
+        "k": 44,
+        "n": 45,
+        "ci": [
+          0.8843305361128119,
+          0.9960665024772425
+        ],
+        "median_steps": 103,
+        "calls": 12.688888888888888
+      }
+    },
+    "paired": {
+      "noise-pi0": {
+        "only_first": 36,
+        "only_second": 0,
+        "p": 2.9103830456733704e-11
+      },
+      "residual-pi0": {
+        "only_first": 35,
+        "only_second": 0,
+        "p": 5.820766091346741e-11
+      },
+      "residual-noise": {
+        "only_first": 0,
+        "only_second": 1,
+        "p": 1.0
+      }
+    }
+  }
+}

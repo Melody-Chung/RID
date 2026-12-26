@@ -1,0 +1,163 @@
+{
+ "sanity": {
+  "determinism": 0.0,
+  "frs_own_chunk_recon_abs": 0.010418386198580265,
+  "frs_noise_to_noise_abs": 0.043027278035879135,
+  "frs_own_chunk_inverted_typ": 0.34344974160194397,
+  "frs_offset_kept": 0.6819304525852203,
+  "mapper_offset_kept": 1.453646957874298,
+  "frs_offset_typ": 1.1118189096450806,
+  "mapper_offset_typ": 3.1320178508758545
+ },
+ "final": {
+  "pi0": {
+   "named_lift": 0.0,
+   "k": 0,
+   "n": 30,
+   "ci": [
+    -1.3877787807814457e-17,
+    0.113517091390478
+   ],
+   "close_err": 29.08904238698291,
+   "typ": 1.0135297286841605,
+   "ood": 0.0,
+   "tag": "final"
+  },
+  "center_only": {
+   "named_lift": 0.7666666666666667,
+   "k": 23,
+   "n": 30,
+   "ci": [
+    0.5907132766967574,
+    0.8820776078949878
+   ],
+   "close_err": 0.9035027701937713,
+   "typ": 5.785641457637151,
+   "ood": 0.8963492063492063,
+   "tag": "final"
+  },
+  "frs_center": {
+   "named_lift": 0.9,
+   "k": 27,
+   "n": 30,
+   "ci": [
+    0.7437855868473339,
+    0.9654007400402839
+   ],
+   "close_err": 1.4581702346932008,
+   "typ": 1.903787116209666,
+   "ood": 0.8684822633506843,
+   "tag": "final"
+  },
+  "dsrl": {
+   "named_lift": 0.06666666666666667,
+   "k": 2,
+   "n": 30,
+   "ci": [
+    0.01847663532769335,
+    0.21323817721072091
+   ],
+   "close_err": 22.49529248455761,
+   "typ": 1.2337771985265944,
+   "ood": 0.0,
+   "tag": "ep800"
+  },
+  "shift_dsrl": {
+   "named_lift": 0.8333333333333334,
+   "k": 25,
+   "n": 30,
+   "ci": [
+    0.6643529481431982,
+    0.9266356575964831
+   ],
+   "close_err": 0.9682198122942094,
+   "typ": 4.502186596393585,
+   "ood": 0.8697354497354497,
+   "tag": "ep800"
+  },
+  "frs_dsrl": {
+   "named_lift": 0.7333333333333333,
+   "k": 22,
+   "n": 30,
+   "ci": [
+    0.5555169795568831,
+    0.8581750444608938
+   ],
+   "close_err": 1.7233721899719756,
+   "typ": 2.0546810187044597,
+   "ood": 0.8606979458450047,
+   "tag": "ep800"
+  },
+  "residual_rl": {
+   "named_lift": 0.6333333333333333,
+   "k": 19,
+   "n": 30,
+   "ci": [
+    0.45513246433604937,
+    0.7812629779598231
+   ],
+   "close_err": 1.9606196425534062,
+   "typ": 1.0152548934022585,
+   "ood": 0.0,
+   "tag": "ep800"
+  }
+ },
+ "decision": [
+  "- shifted-centre DSRL vs plain DSRL: better (CIs do not overlap)",
+  "- shifted-centre DSRL vs centre only: not separable (0.83 vs 0.77, CIs overlap)",
+  "- shifted-centre DSRL vs residual RL: not separable (0.83 vs 0.63, CIs overlap)",
+  "- FRS-centre DSRL vs shifted-centre (mapper) DSRL: not separable (0.73 vs 0.83, CIs overlap)",
+  "- FRS-centre DSRL vs plain DSRL: better (CIs do not overlap)",
+  "- FRS centre only vs mapper centre only: not separable (0.90 vs 0.77, CIs overlap)"
+ ],
+ "paired": [
+  {
+   "a": "frs_center",
+   "b": "center_only",
+   "a_only": 5,
+   "b_only": 1,
+   "n": 30,
+   "p": 0.21875
+  },
+  {
+   "a": "frs_center",
+   "b": "res_norl",
+   "a_only": 1,
+   "b_only": 1,
+   "n": 30,
+   "p": 1.0
+  },
+  {
+   "a": "frs_dsrl",
+   "b": "frs_center",
+   "a_only": 0,
+   "b_only": 5,
+   "n": 30,
+   "p": 0.0625
+  },
+  {
+   "a": "frs_dsrl",
+   "b": "shift_dsrl",
+   "a_only": 1,
+   "b_only": 4,
+   "n": 30,
+   "p": 0.375
+  },
+  {
+   "a": "shift_dsrl",
+   "b": "res_norl",
+   "a_only": 1,
+   "b_only": 3,
+   "n": 30,
+   "p": 0.625
+  },
+  {
+   "a": "residual_rl",
+   "b": "res_norl",
+   "a_only": 0,
+   "b_only": 8,
+   "n": 30,
+   "p": 0.0078125
+  }
+ ]
+}

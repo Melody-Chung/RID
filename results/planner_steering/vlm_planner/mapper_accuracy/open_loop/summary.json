@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "args": {
+      "checkpoint": ".local/models/pi0-libero",
+      "sim_python": "~/miniforge3/envs/libero/bin/python",
+      "out": "runs/planner_steering/vlm_planner/ab_openloop",
+      "probe": "runs/noise_action_map/direction_templates/elements/probe/probe.npz",
+      "suite": "libero_90",
+      "task_ids": "46,0",
+      "episodes": 2,
+      "seed": 100,
+      "max_t": 200,
+      "planner": "scripted",
+      "llm_model": "gpt-6-astra",
+      "llm_effort": "medium",
+      "script": "dx+3cm dy-2cm 8step; dz+2cm 6step; dy+4cm dz-1cm 10step; dx-2cm 5step; grip=close 6step; dx+1cm dy+1cm dz+2cm 8step; grip=open 6step; 10step; rz+10deg 8step; dy-3cm 10step; dx+2cm dz-2cm 12step",
+      "steer": "noise",
+      "no_objects": false,
+      "max_seg_steps": 25,
+      "max_units": 0.6,
+      "refine": 0,
+      "no_zero_leak": false,
+      "adapt": false,
+      "baseline_steps": 10,
+      "max_llm_calls": 80,
+      "history": 6,
+      "batch": 1,
+      "num_steps": 10,
+      "gif_stride": 2,
+      "task_list": [
+        46,
+        0
+      ],
+      "task_id": 0
+    },
+    "action_execution": "openpi_libero_passthrough_v1",
+    "prompts": {
+      "46": "pick up the alphabet soup and put it in the basket",
+      "0": "close the top drawer of the cabinet"
+    },
+    "elapsed_s": 121.0238684740034
+  },
+  "rows": [
+    {
+      "task": 46,
+      "prompt": "pick up the alphabet soup and put it in the basket",
+      "episodes": 2,
+      "success": 1,
+      "mean_steps": 189.0,
+      "llm_calls": 47,
+      "mapper": {
+        "n": 57,
+        "median_ratio": 0.7528500455565428,
+        "iqr": [
+          0.577598151305464,
+          1.1264720971973232
+        ],
+        "sign_ok": 1.0,
+        "within_10pct": 0.21052631578947367,
+        "leak_median": 0.008589951321482658,
+        "leak_p90": 0.04439158141613011,
+        "grip_ok": 0.625,
+        "grip_n": 8,
+        "solve_iters": 0.0,
+        "solve_s": 0.16520017980810928
+      }
+    },
+    {
+      "task": 0,
+      "prompt": "close the top drawer of the cabinet",
+      "episodes": 2,
+      "success": 0,
+      "mean_steps": 200.0,
+      "llm_calls": 51,
+      "mapper": {
+        "n": 58,
+        "median_ratio": 1.4316571902896331,
+        "iqr": [
+          1.0356852508040881,
+          1.9254691128002952
+        ],
+        "sign_ok": 0.9827586206896551,
+        "within_10pct": 0.25862068965517243,
+        "leak_median": 0.02439146116375923,
+        "leak_p90": 0.12471459731459622,
+        "grip_ok": 0.9,
+        "grip_n": 10,
+        "solve_iters": 0.0,
+        "solve_s": 0.1651395409226454
+      }
+    }
+  ]
+}
