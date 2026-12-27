@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RID: Noise Steering Is a Residual In Disguise</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="When does steering the input noise of a frozen vision-language-action model beat adding the same offset to its actions? Matched comparisons on LIBERO and DROID, with rollout videos.">
+<meta property="og:title" content="RID: Noise Steering Is a Residual In Disguise">
+<meta property="og:description" content="When does steering the noise of a frozen VLA beat adding the same offset to its actions?">
+<meta property="og:image" content="https://melody-chung.github.io/RID/img/scene_soup.jpg">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/commissioner-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 8 4 0 8z" fill="context-stroke"/></marker></defs></svg>
+
+<header class="top wrap">
+  <h1>RID: Noise Steering Is a Residual In Disguise</h1>
+  <p class="authors"><span>Cheng-Fang Chung,</span> <span>Bo-Yu Lien,</span> <span>Yu-Tung Lo,</span> <span>Li-Chen Wang</span></p>
+  <p class="venue">National Taiwan University · Robot Perception and Learning, 115-1</p>
+  <p class="links"><a href="https://github.com/Melody-Chung/RID"><svg viewBox="0 0 16 16" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Code on GitHub</a></p>
+  <nav aria-label="Sections">
+    <a href="#residual">Noise ≈ residual</a><a href="#mapper">Mapper vs FRS</a><a href="#vlm">VLM in command</a><a href="#choose">Which knob</a><a href="#refs">References</a>
+  </nav>
+</header>
+
+<main>
+<section class="wrap hero" aria-label="Three runs from one start state">
+  <figure class="scene">
+    <svg id="scene" viewBox="0 190 896 600" role="img" aria-label="Hand paths of three runs drawn on the start frame: the two steered runs reach the soup and the basket, the policy alone goes to the wrong can"></svg>
+    <div class="scrub">
+      <button id="play" type="button" class="round" aria-label="Play the three runs"></button>
+      <input id="time" type="range" min="0" max="400" value="400" aria-label="Robot step">
+      <output id="step" for="time">step 400</output>
+    </div>
+  </figure>
+  <div class="story">
+    <p class="lead">A flow-matching VLA turns random noise into robot actions. Push the noise and the robot moves differently, with the weights untouched.</p>
+    <p class="lead strong">When does that beat adding the same offset to the action?</p>
+    <ul class="runs" id="runs"></ul>
+    <p class="note">Unseen task, “put the alphabet soup in the basket”. Astra, a vision-language model, sends short commands on top of π0’s own motion. The commands go in through the noise or straight onto the action.</p>
+  </div>
+</section>
+
+<section class="wrap summary">
+  <h2>In short</h2>
+  <ol class="points">
+    <li><b>The noise acts like an action offset.</b> In π0 and π0.5 fine-tuned on LIBERO, 84–90% of what a noise push does lands on the matching action dimension.</li>
+    <li><b>So no inversion is needed.</b> A mapper from offset to noise does as well as Flow Reversal Steering (0.43 vs 0.35 success, p = 0.10), and so does a plain action offset.</li>
+    <li><b>With a VLM in command, the two knobs tie.</b> 0.87 with the noise, 0.88 with the offset over four tasks. With scripted commands, the noise is more forgiving of a “close gripper” sent too early: 0.70 vs 0.33.</li>
+  </ol>
+</section>
+
+<section class="wrap method" id="method">
+  <h2>One request, two knobs</h2>
+  <p class="intro">Both knobs receive the same command from the same start state and the same random stream. The only difference is where the command enters.</p>
+  <svg class="diagram wide" viewBox="0 0 1100 330" role="img" aria-label="A command enters either as an offset on the noise before the frozen action expert, or as an offset on the action chunk after it">
+    <rect class="frozen" x="204" y="168" width="494" height="140" rx="14"/><text class="tag" x="220" y="298">Frozen VLA, weights never change</text>
+    <path class="wire" d="M150 240H222"/><path class="wire" d="M414 240H470"/><path class="wire" d="M680 240H752"/><path class="wire" d="M892 240H940"/>
+    <g class="box"><rect x="10" y="204" width="140" height="72" rx="10"/><text x="80" y="236">Observation</text><text class="s" x="80" y="258">images, state, text</text></g>
+    <g class="box solid"><rect x="224" y="204" width="190" height="72" rx="10"/><text x="319" y="236">VLM backbone</text><text class="s" x="319" y="258">PaliGemma</text></g>
+    <g class="box solid"><rect x="472" y="204" width="208" height="72" rx="10"/><text x="576" y="236">Flow action expert</text><text class="s" x="576" y="258">noise → action, 10 steps</text></g>
+    <g class="box"><rect x="942" y="204" width="148" height="72" rx="10"/><text x="1016" y="236">Robot</text><text class="s" x="1016" y="258">execute, re-plan</text></g>
+    <g class="box"><rect x="754" y="204" width="138" height="72" rx="10"/><text x="823" y="236">Action chunk</text><text class="s" x="823" y="258">10 or 50 steps</text></g>
+    <g class="box vlm"><rect x="10" y="22" width="250" height="72" rx="10"/><text x="135" y="54">Command</text><text class="s" x="135" y="76">from a VLM, a script or RL</text></g>
+    <path class="wire vlmw" d="M260 58H398"/><path class="wire vlmw" d="M330 58V20H915V40"/>
+    <g class="box n"><rect x="400" y="28" width="150" height="60" rx="10"/><text x="475" y="54">Noise knob</text><text class="s" x="475" y="74">z + Δz</text></g>
+    <g class="box r"><rect x="840" y="42" width="150" height="60" rx="10"/><text x="915" y="68">Action knob</text><text class="s" x="915" y="88">a + Δa</text></g>
+    <path class="wire nw" d="M550 58H576V202"/><path class="wire rw" d="M915 102V226"/>
+    <circle class="plus rw" cx="915" cy="240" r="11"/><path class="rw" d="M909 240h12M915 234v12"/>
+    <circle class="plus nw" cx="576" cy="146" r="11"/><path class="nw" d="M570 146h12M576 140v12"/><text class="s side" x="598" y="151">random noise z</text>
+  </svg>
+  <svg class="diagram tall" viewBox="0 0 350 500" role="img" aria-label="A command enters either as an offset on the noise before the frozen action expert, or as an offset on the action chunk after it">
+    <rect class="frozen" x="128" y="150" width="218" height="172" rx="14"/><text class="tag" x="142" y="312">Frozen VLA</text>
+    <path class="wire" d="M237 58V88"/><path class="wire" d="M237 128V162"/><path class="wire" d="M237 224V240"/><path class="wire" d="M237 292V348"/><path class="wire" d="M237 400V438"/>
+    <path class="wire vlmw" d="M54 292V212"/><path class="wire vlmw" d="M54 344V384"/><path class="wire nw" d="M54 156V143H222"/><path class="wire rw" d="M104 418H222"/>
+    <g class="box"><rect x="137" y="6" width="200" height="52" rx="10"/><text x="237" y="29">Observation</text><text class="s" x="237" y="48">images, state, text</text></g>
+    <text class="s" x="237" y="108">random noise z</text>
+    <g class="box solid"><rect x="137" y="164" width="200" height="60" rx="10"/><text x="237" y="190">VLM backbone</text><text class="s" x="237" y="210">PaliGemma</text></g>
+    <g class="box solid"><rect x="137" y="242" width="200" height="50" rx="10"/><text x="237" y="273">Flow action expert</text></g>
+    <g class="box"><rect x="137" y="350" width="200" height="50" rx="10"/><text x="237" y="381">Action chunk</text></g>
+    <g class="box"><rect x="137" y="440" width="200" height="50" rx="10"/><text x="237" y="471">Robot</text></g>
+    <g class="box vlm"><rect x="4" y="292" width="100" height="52" rx="10"/><text x="54" y="324">Command</text></g>
+    <g class="box n"><rect x="4" y="156" width="100" height="54" rx="10"/><text x="54" y="180">Noise</text><text class="s" x="54" y="199">z + Δz</text></g>
+    <g class="box r"><rect x="4" y="386" width="100" height="54" rx="10"/><text x="54" y="410">Action</text><text class="s" x="54" y="429">a + Δa</text></g>
+  </svg>
+</section>
+
+<section class="wrap" id="residual">
+  <h2>In a fine-tuned VLA, the noise behaves like an action offset</h2>
+  <div class="two pad">
+    <div class="padvideo"><video id="padv" muted playsinline preload="metadata" poster="media/pad.jpg" aria-label="π0 with a noise push"></video></div>
+    <div>
+      <h3>Push the noise yourself</h3>
+      <p>Same scene, same prompt, same random noise. Each button adds one fixed push Δz to the noise of the frozen π0 at every re-plan. Nothing else changes.</p>
+      <div class="dpad" id="dpad" role="group" aria-label="Direction of the noise push"></div>
+      <p class="read" id="padread" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <div class="two matrixrow">
+    <div>
+      <h3>One noise dimension, one action dimension</h3>
+      <p>We push each coordinate of the noise and measure how the predicted action changes. Pick an action to see which noise moves it.</p>
+      <div class="seg" id="mtoggle" role="group" aria-label="Model"></div>
+      <p class="read" id="mread" aria-live="polite"></p>
+      <p class="note">Over all pushes together, the matching dimension gets 84–90%. On π0.5-DROID we checked the reverse direction. Editing one joint and working back to the noise puts 62–95% of the edit on the matching coordinate.</p>
+    </div>
+    <div class="matrix" id="matrix"></div>
+  </div>
+
+  <div class="two">
+    <figure><h3>Pushes add up</h3>
+      <p>The noise found for “+x and +y” points along the sum of the noises for “+x” and “+y”. With one of the two swapped for an unrelated push, it does not.</p>
+      <div id="compose" class="chart"></div>
+      <figcaption>Cosine between the noise of a combined edit and the sum of two single edits, π0-LIBERO, 50 states.</figcaption></figure>
+    <figure><h3>Fine-tuning takes the choice out of the noise</h3>
+      <p>Before fine-tuning, different noises give clearly different motions. Afterwards they barely do. On trained LIBERO tasks, ordinary noise explains only 1.4% (π0) and 2.2% (π0.5) of the action variance.</p>
+      <div id="spread" class="chart"></div>
+      <figcaption>Spread of the hand over random noises at one state, in cm over 8 steps, median.</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap" id="mapper">
+  <h2>So a mapper can replace flow reversal</h2>
+  <p class="intro">Flow Reversal Steering (FRS) writes the action it wants, runs the flow backwards to find a matching noise, then decodes again. If each noise coordinate already moves its own action coordinate, the backward pass is not needed. Our mapper pushes each noise coordinate until the action has the wanted offset, using forward decodes only.</p>
+  <div class="pipes">
+    <div class="pipe"><b>FRS</b><ol><li>Decode the policy’s action</li><li>Edit it</li><li class="hot">Run the flow backwards</li><li>Decode again</li></ol></div>
+    <div class="pipe ours"><b>Mapper (ours)</b><ol><li>Decode the policy’s action</li><li>Set Δz for the wanted offset</li><li>Decode z + Δz</li></ol></div>
+  </div>
+
+  <div class="two">
+    <figure><h3>Zero-shot, 12 unseen tasks</h3>
+      <div id="frsbars" class="chart"></div>
+      <figcaption>Success rate of π0.5-LIBERO with coarse direction commands from a script, n = 120 per method, same start states. Whiskers are 95% intervals. The mapper is not significantly better than FRS (p = 0.10) or the scaled action offset (p = 0.14).</figcaption></figure>
+    <figure><h3>As a starting point for reinforcement learning</h3>
+      <p>π0 is told to pick up the soup, but must be steered to another object. DSRL, which learns a noise policy, starts from ordinary noise and lifts the right object in 12 of 30 episodes after 800 training episodes, still rising. Moving the centre of the noise first, with FRS or with our mapper, gives 25 of 30 for both. That gain comes from the centre, not from the learning: with no learning at all, FRS reaches 26 and the mapper 27. A plain action offset without learning reaches 23, which is not clearly worse (p = 0.29 against the mapper).</p>
+      <div id="rl" class="chart"></div>
+      <figcaption>Named object lifted, 30 evaluation episodes per point, one training seed, π0-LIBERO. FRS, the mapper and the offset get the same coarse direction commands. Dashed lines use no learning.</figcaption></figure>
+  </div>
+
+  <div class="taskbox">
+    <div class="taskhead"><h3>Watch any of the 16 tasks</h3>
+      <label>Task <select id="task22"></select></label></div>
+    <div class="vids four" id="vids22"></div>
+    <p class="note">Always the first start state of each task, not picked by outcome. The four tasks marked “π0.5 often solves it” are not in the 12-task average.</p>
+  </div>
+</section>
+
+<section class="dark" id="vlm"><div class="wrap">
+  <h2>Put a VLM in command, and the two knobs tie</h2>
+  <p class="intro">Astra looks at the scene every few steps and says how far π0’s motion is off. The same words go in through the noise or onto the action. Both rescue the unseen tasks equally well, and both hurt on the bowl.</p>
+  <div class="tabs" id="vtabs" role="group" aria-label="Task"></div>
+  <div class="vids three" id="vidsLive"></div>
+  <p class="note" id="vnote"></p>
+  <div id="livekey"></div>
+  <div id="live" class="livebars"></div>
+</div></section>
+
+<section class="wrap" id="score">
+  <h2>Every matched comparison, side by side</h2>
+  <p class="intro">Each row compares the two knobs on the same start states. Left of the line the action offset did better, right of it the noise did.</p>
+  <div id="forest" class="forest"></div>
+  <p class="note">Bars are 95% intervals of the difference in success rate. “VLM” marks rows with a live vision-language model; the others use scripted commands. Commands and noise strengths differ between experiments, so compare within a row.</p>
+</section>
+
+<section class="wrap" id="early">
+  <h2>When “close” comes too early, the noise is more forgiving</h2>
+  <div class="two gripbox">
+    <div>
+      <p>Here a script sends the “close”, not a VLM. An action offset closes the fingers now, wherever the hand is. A noise push asks π0 for its own grasp, and π0 goes down first.</p>
+      <div class="ctl"><span>Hand above the object</span><div class="seg" id="gheight" role="group" aria-label="Height"></div></div>
+      <div id="gripbars" class="chart"></div>
+      <p class="read" id="gripread" aria-live="polite"></p>
+    </div>
+    <div class="vids three small" id="vidsGrip"></div>
+  </div>
+  <p class="note">The noise is forgiving, not stronger. With the soup can, π0 grasps from 10 cm without any command (19 of 20), and the noise simply does not get in the way. With the ketchup, which π0 rarely grasps by itself (2 of 20), the offset still leads by 13 to 9. The noise also cannot stop a grasp that π0 has decided on (0.24 vs 0.78).</p>
+</section>
+
+<section class="wrap" id="choose">
+  <h2>Which knob should you use?</h2>
+  <table class="choose">
+    <thead><tr><th>You want to</th><th>Use</th><th>Because</th></tr></thead>
+    <tbody>
+      <tr><td>Move the hand somewhere</td><td class="r">Action offset</td><td>Exact, cheaper, and 0.81 vs 0.71 when the target is an object the prompt does not name</td></tr>
+      <tr><td>Trigger a grasp, unsure of the height</td><td class="n">Noise</td><td>It does not break a grasp π0 would make anyway: 0.70 vs 0.33 from 10 cm</td></tr>
+      <tr><td>Trigger a grasp at the right height</td><td class="r">Action offset</td><td>0.81 vs 0.60 from 2–5 cm</td></tr>
+      <tr><td>Forbid a grasp</td><td class="r">Action offset</td><td>0.78 vs 0.24</td></tr>
+      <tr><td>Both at once</td><td>Offset for the hand, noise for the gripper</td><td>122 of 150, the same as an offset for the hand with π0’s own gripper</td></tr>
+    </tbody></table>
+  <h3>What we did not test</h3>
+  <p class="limits">Everything here is simulation or logged robot frames; no real robot was run. A live VLM that sends only gripper commands was tried only on a short grasp-and-lift of two objects: with Astra we found no difference between the knobs, and with a weaker GPT model the noise was slightly ahead (0.57 vs 0.48, n = 96, p = 0.049), on the ketchup bottle only. Most closed-loop results use two to four pick-and-place tasks and object positions from the simulator. In one seen task that π0 already solves, putting a bowl on a plate, both knobs made it worse (0.93 alone, 0.40 with noise, 0.50 with the offset). Lighting, camera and extra objects were changed only mildly and on one task: the 14 noise directions stayed just as distinct (97%), but no full task was steered under these changes.</p>
+</section>
+
+<section class="wrap refs" id="refs">
+  <h2>References</h2>
+  <ul>
+    <li><b>FRS</b> Tang et al. <a href="https://arxiv.org/abs/2606.13675">Improving Robotic Generalist Policies via Flow Reversal Steering</a></li>
+    <li><b>DSRL</b> Wagenmaker et al. <a href="https://arxiv.org/abs/2506.15799">Steering Your Diffusion Policy with Latent Space Reinforcement Learning</a></li>
+    <li><b>UniSteer</b> Lu et al. <a href="https://arxiv.org/abs/2605.10821">Unified Noise Steering for Efficient Human-Guided VLA Adaptation</a></li>
+    <li><b>FlowDAgger</b> <a href="https://microsoft.github.io/FlowDAgger">Project page</a></li>
+    <li><b>π0</b> Black et al. <a href="https://arxiv.org/abs/2410.24164">A Vision-Language-Action Flow Model for General Robot Control</a></li>
+    <li><b>π0.5</b> Physical Intelligence. <a href="https://arxiv.org/abs/2504.16054">A Vision-Language-Action Model with Open-World Generalization</a></li>
+    <li><b>LIBERO</b> Liu et al. <a href="https://arxiv.org/abs/2306.03310">Benchmarking Knowledge Transfer for Lifelong Robot Learning</a></li>
+    <li><b>DROID</b> Khazatsky et al. <a href="https://arxiv.org/abs/2403.12945">A Large-Scale In-The-Wild Robot Manipulation Dataset</a></li>
+  </ul>
+</section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
